@@ -64,8 +64,8 @@ Hier is een overzicht van enkele basiscommando's voor Docker, samen met een kort
 Functie: Dit commando wordt gebruikt om een container te maken en te starten op basis van een specifieke Docker-image.
 Gebruik: Het basisgebruik van docker run is als volgt:
 
-`docker run [opties] [image][:tag] [commando] [argumenten]
-`
+## Dockerfile
+Een Dockerfile is een tekstbestand dat een set instructies bevat waarmee Docker-images kunnen worden gebouwd. Deze instructies worden in chronologische volgorde uitgevoerd om de configuratie van de image te definiëren. Een Dockerfile kan verschillende acties bevatten, zoals het installeren van software, het kopiëren van bestanden naar de image, het instellen van omgevingsvariabelen en het specificeren van het uitvoerbare commando dat moet worden uitgevoerd wanneer een container wordt gestart op basis van de image.
 
 
 
