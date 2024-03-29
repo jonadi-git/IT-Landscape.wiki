@@ -117,12 +117,8 @@ Docker Compose is een tool waarmee je eenvoudig meerdere Docker-containers kunt 
 
 Hier is een voorbeeld van een eenvoudig docker-compose.yml-bestand. Dit docker-compose.yml-bestand definieert een omgeving met twee services: een applicatieserver (app) en een MongoDB-database (mongodb).
 
-
-
-`version: '3'`
-
+`version: 3`
 `services:`
-
   `app:`
     `build: .`
     `ports:`
@@ -131,6 +127,7 @@ Hier is een voorbeeld van een eenvoudig docker-compose.yml-bestand. Dit docker-c
       `- mongodb`
     `networks:`
       `- app-network`
+
   `mongodb:`
     `image: mongo`
     `restart: always`
@@ -171,28 +168,7 @@ Dit docker-compose.yml-bestand  zorgt ervoor dat een applicatieserver en een Mon
 
 
 
-`version: 3
-services:
-  app:
-    build: .
-    ports:
-      - "3000:3000"
-    depends_on:
-      - mongodb
-    networks:
-      - app-network
 
-  mongodb:
-    image: mongo
-    restart: always
-    environment:
-      MONGO_INITDB_DATABASE: it-landscape
-    networks:
-      - app-network
-
-networks:
-  app-network:
-    driver: bridge`
 
 
 
