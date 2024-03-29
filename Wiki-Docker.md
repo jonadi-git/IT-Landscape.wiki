@@ -38,7 +38,7 @@ De installatiestappen kunnen variëren afhankelijk van de Linux-distributie die 
 
 1. Open een terminalvenster.
 2. Voer de volgende commando's uit om Docker te installeren:
-> `sudo apt-get update
+`sudo apt-get update
 sudo apt-get install docker-ce docker-ce-cli containerd.io`
 
 3. Start de Docker-service met het volgende commando:
