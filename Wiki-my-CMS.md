@@ -27,37 +27,37 @@ Hier zijn stapsgewijze instructies voor het opstarten van WordPress via Docker:
 > Stap 3: Maak een docker-compose.yml bestand
 > Maak een bestand genaamd docker-compose.yml in je projectmap en voeg de volgende inhoud toe:
 
-````version: '3.1'`
+``` version: '3.1'
 
-`services:`
+services:
 
-  `wordpress:`
-    `image: wordpress`
-    `restart: always`
-    `ports:`
-      `- 8080:80`
-    `environment:`
-      `WORDPRESS_DB_HOST: db`
-      `WORDPRESS_DB_USER: exampleuser`
-      `WORDPRESS_DB_PASSWORD: examplepass`
-      `WORDPRESS_DB_NAME: exampledb`
-    `volumes:`
-      `- wordpress:/var/www/html`
+  wordpress:
+    image: wordpress
+    restart: always
+    ports:
+      - 8080:80
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: exampleuser
+      WORDPRESS_DB_PASSWORD: examplepass
+      WORDPRESS_DB_NAME: exampledb
+    volumes:
+      - wordpress:/var/www/html
 
-  `db:`
-    `image: mysql:8.0`
-    `restart: always`
-    `environment:`
-      `MYSQL_DATABASE: exampledb`
-      `MYSQL_USER: exampleuser`
-      `MYSQL_PASSWORD: examplepass`
-      `MYSQL_RANDOM_ROOT_PASSWORD: '1'`
-    `volumes:`
-      `- db:/var/lib/mysql`
+  db:
+    image: mysql:8.0
+    restart: always
+    environment:
+      MYSQL_DATABASE: exampledb
+      MYSQL_USER: exampleuser
+      MYSQL_PASSWORD: examplepass
+      MYSQL_RANDOM_ROOT_PASSWORD: '1'
+    volumes:
+      - db:/var/lib/mysql
 
-`volumes:`
-  `wordpress:`
-  `db:```
+volumes:
+  wordpress:
+  db: ```
 
 Dit docker-compose-bestand zal een MySQL-container en een WordPress-container opzetten en ze aan elkaar koppelen.
 
