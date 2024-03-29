@@ -7,15 +7,19 @@ Het wordt gebruikt om de ontwikkeling en implementatie van applicaties te stroom
 
 ## Wat zijn containers?
 Containers zijn geïsoleerde omgevingen waarin applicaties worden uitgevoerd met hun eigen besturingssysteem, bibliotheken en configuratie. Ze zijn snel te maken, licht van gewicht en delen de onderliggende kernel van het hostbesturingssysteem, waardoor ze efficiënt zijn in gebruik van middelen.
+![Docker Container](https://www.altexsoft.com/static/blog-post/2023/11/50d965c7-b468-4de6-ad45-d8c8cb385a02.webp)
 
 ## Wat zijn Images?
-Een image is een alleen-lezen sjabloon met instructies voor het maken van een container. Het bevat alle benodigde bestanden, bibliotheken en configuraties om een container te starten. Images worden gebouwd met behulp van Dockerfiles.
+Een image is een alleen lezen sjabloon met instructies voor het maken van een container. Het bevat alle benodigde bestanden, bibliotheken en configuraties om een container te starten. Images worden gebouwd met behulp van Dockerfiles.
+![Docker Images](https://cdn.ttgtmedia.com/rms/onlineImages/itops-docker_image-f.png)
 
 ## Wat is een Dockerfile?
 Een Dockerfile is een tekstbestand met een reeks instructies die Docker vertellen hoe een image moet worden gebouwd. Het bevat commando's zoals het installeren van software, kopiëren van bestanden en instellen van omgevingsvariabelen.
+![Dockerfile](https://miro.medium.com/v2/resize:fit:940/1*wDC9bAk_EJP4D_6pU5VNgQ.png)
 
 ## Wat is een Docker Hub?
 Docker Hub is een gecentraliseerde repository voor het delen en distribueren van Docker-images. Het bevat duizenden openbare images die direct kunnen worden gebruikt, evenals tools voor het bouwen, testen en implementeren van Docker-images.
+![Dockerhub](https://www.javainuse.com/static/dock-8-11-min.JPG)
 
 Door deze concepten te begrijpen en te gebruiken, kunnen ontwikkelaars en operators applicaties snel ontwikkelen, testen en implementeren, terwijl ze profiteren van de flexibiliteit en efficiëntie van containerisatie.
 
