@@ -144,25 +144,25 @@ Hier is een voorbeeld van een eenvoudig docker-compose.yml-bestand. Dit docker-c
 
 Laten we de belangrijkste onderdelen van dit bestand bekijken:
 
-version: '3': Dit geeft de versie van Docker Compose aan die wordt gebruikt in het bestand. In dit geval is het versie 3.
+> version: '3': Dit geeft de versie van Docker Compose aan die wordt gebruikt in het bestand. In dit geval is het versie 3.
 
-services: Dit is een sectie waarin de verschillende services worden gedefinieerd die je wilt opzetten.
+> services: Dit is een sectie waarin de verschillende services worden gedefinieerd die je wilt opzetten.
 
-app: Dit definieert de applicatieserver-service. Enkele belangrijke aspecten zijn:
+> app: Dit definieert de applicatieserver-service. Enkele belangrijke aspecten zijn:
 
-build: .: Dit vertelt Docker Compose om de Dockerfile in de huidige directory te gebruiken om de image voor de applicatieserver te bouwen.
-ports: - "3000:3000": Dit koppelt poort 3000 van de host aan poort 3000 van de container, waardoor de applicatie beschikbaar wordt op poort 3000 van de host.
-depends_on: - mongodb: Dit geeft aan dat de applicatieserver-service afhankelijk is van de MongoDB-service. Dit betekent dat de MongoDB-service eerst moet worden gestart voordat de applicatieserver wordt gestart.
-networks: - app-network: Dit voegt de applicatieserver-service toe aan het aangepaste netwerk genaamd "app-network".
-mongodb: Dit definieert de MongoDB-service. Enkele belangrijke aspecten zijn:
+> build: .: Dit vertelt Docker Compose om de Dockerfile in de huidige directory te gebruiken om de image voor de applicatieserver te bouwen.
+> ports: - "3000:3000": Dit koppelt poort 3000 van de host aan poort 3000 van de container, waardoor de applicatie beschikbaar wordt op poort 3000 van de host.
+> depends_on: - mongodb: Dit geeft aan dat de applicatieserver-service afhankelijk is van de MongoDB-service. Dit betekent dat de MongoDB-service eerst moet worden gestart voordat de applicatieserver wordt gestart.
+> networks: - app-network: Dit voegt de applicatieserver-service toe aan het aangepaste netwerk genaamd "app-network".
+> mongodb: Dit definieert de MongoDB-service. Enkele belangrijke aspecten zijn:
 
-image: mongo: Dit geeft aan dat de officiële MongoDB-image moet worden gebruikt voor deze service.
-restart: always: Dit zorgt ervoor dat de MongoDB-container altijd opnieuw wordt gestart als deze stopt.
-environment: MONGO_INITDB_DATABASE: it-landscape: Dit stelt een omgevingsvariabele in die wordt gebruikt om de naam van de initiële database in MongoDB aan te geven.
-networks: - app-network: Dit voegt de MongoDB-service toe aan hetzelfde aangepaste netwerk genaamd "app-network".
-networks: Dit definieert aangepaste netwerken die door de services worden gebruikt om met elkaar te communiceren.
+> image: mongo: Dit geeft aan dat de officiële MongoDB-image moet worden gebruikt voor deze service.
+> restart: always: Dit zorgt ervoor dat de MongoDB-container altijd opnieuw wordt gestart als deze stopt.
+> environment: MONGO_INITDB_DATABASE: it-landscape: Dit stelt een omgevingsvariabele in die wordt gebruikt om de naam van de initiële database in MongoDB aan te geven.
+> networks: - app-network: Dit voegt de MongoDB-service toe aan hetzelfde aangepaste netwerk genaamd "app-network".
+> networks: Dit definieert aangepaste netwerken die door de services worden gebruikt om met elkaar te communiceren.
 
-app-network: Dit definieert een aangepast brugnetwerk genaamd "app-network", dat wordt gebruikt door zowel de applicatieserver- als de MongoDB-service
+> app-network: Dit definieert een aangepast brugnetwerk genaamd "app-network", dat wordt gebruikt door zowel de applicatieserver- als de MongoDB-service
 
 Dit docker-compose.yml-bestand  zorgt ervoor dat een applicatieserver en een MongoDB-database worden opgezet als containers, waarbij ze met elkaar kunnen communiceren via het aangepaste netwerk "app-network". De applicatieserver kan worden bereikt op poort 3000 van de host, terwijl de MongoDB-database intern wordt gebruikt door de applicatieserver-service.
 
