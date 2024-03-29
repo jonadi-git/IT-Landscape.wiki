@@ -111,28 +111,28 @@ Docker Compose is een tool waarmee je eenvoudig meerdere Docker-containers kunt 
 
 Hier is een voorbeeld van een eenvoudig docker-compose.yml-bestand. Dit docker-compose.yml-bestand definieert een omgeving met twee services: een applicatieserver (app) en een MongoDB-database (mongodb).
 
-`version: '3'
-services:
-  app:
-    build: .
-    ports:
-      - "3000:3000"
-    depends_on:
-      - mongodb
-    networks:
-      - app-network
+``version: '3'`
+`services:`
+  `app:`
+    `build: .`
+    `ports:`
+      `- "3000:3000"`
+    `depends_on:`
+      `- mongodb`
+    `networks:`
+      `- app-network`
 
-  mongodb:
-    image: mongo
-    restart: always
-    environment:
-      MONGO_INITDB_DATABASE: it-landscape
-    networks:
-      - app-network
+  `mongodb:`
+    `image: mongo`
+    `restart: always`
+    `environment:`
+      `MONGO_INITDB_DATABASE: it-landscape`
+    `networks:`
+      `- app-network`
 
-networks:
-  app-network:
-    driver: bridge`
+`networks:`
+  `app-network:`
+    `driver: bridge``
 
 Laten we de belangrijkste onderdelen van dit bestand bekijken:
 
@@ -156,7 +156,7 @@ networks: Dit definieert aangepaste netwerken die door de services worden gebrui
 
 app-network: Dit definieert een aangepast brugnetwerk genaamd "app-network", dat wordt gebruikt door zowel de applicatieserver- als de MongoDB-service
 
-In wezen zorgt dit docker-compose.yml-bestand ervoor dat een applicatieserver en een MongoDB-database worden opgezet als containers, waarbij ze met elkaar kunnen communiceren via het aangepaste netwerk "app-network". De applicatieserver kan worden bereikt op poort 3000 van de host, terwijl de MongoDB-database intern wordt gebruikt door de applicatieserver-service.
+Dit docker-compose.yml-bestand  zorgt ervoor dat een applicatieserver en een MongoDB-database worden opgezet als containers, waarbij ze met elkaar kunnen communiceren via het aangepaste netwerk "app-network". De applicatieserver kan worden bereikt op poort 3000 van de host, terwijl de MongoDB-database intern wordt gebruikt door de applicatieserver-service.
 
 
 
