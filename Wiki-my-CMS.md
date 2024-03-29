@@ -76,6 +76,6 @@ Als je problemen ondervindt tijdens het opstartproces, zijn hier enkele bronnen 
 * Officiële Docker-documentatie
 * WordPress Docker Hub-pagina
 * [Stack Overflow](https://stackoverflow.com/) - Een community van ontwikkelaars waar je vragen kunt stellen en antwoorden kunt vinden over allerlei technische problemen.
-* [Easy Local WordPress Setup in 5 Minutes with Docker!](https://www.youtube.com/watch?v=gEceSAJI_3s)
+* [Easy Local WordPress Setup in 5 Minutes with Docker!](https://www.youtube.com/watch?v=gEceSAJI_3s) - stapsgewijze instructies voor het opstarten van WordPress via Docker
 
 Met deze bronnen en de bovenstaande instructies zou je WordPress moeten kunnen opstarten via Docker zonder al te veel problemen.
