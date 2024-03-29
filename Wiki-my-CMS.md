@@ -27,8 +27,7 @@ Hier zijn stapsgewijze instructies voor het opstarten van WordPress via Docker:
 > Stap 3: Maak een docker-compose.yml bestand
 > Maak een bestand genaamd docker-compose.yml in je projectmap en voeg de volgende inhoud toe:
 
-``` version: '3.1'
-
+```version: 3.1
 services:
 
   wordpress:
@@ -57,7 +56,7 @@ services:
 
 volumes:
   wordpress:
-  db: ```
+  db:```
 
 Dit docker-compose-bestand zal een MySQL-container en een WordPress-container opzetten en ze aan elkaar koppelen.
 
