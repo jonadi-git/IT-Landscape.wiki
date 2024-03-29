@@ -42,10 +42,10 @@ De installatiestappen kunnen variëren afhankelijk van de Linux-distributie die 
 sudo apt-get install docker-ce docker-ce-cli containerd.io`
 
 3. Start de Docker-service met het volgende commando:
-> `sudo systemctl start docker`
+`sudo systemctl start docker`
 
 4. Voeg uw gebruiker toe aan de docker-groep, zodat u Docker-opdrachten zonder sudo kunt uitvoeren:
-> `sudo usermod -aG docker $USER`
+ `sudo usermod -aG docker $USER`
 
 5. Log uit en log opnieuw in om de groepsinstellingen toe te passen.
 
@@ -63,5 +63,9 @@ Hier is een overzicht van enkele basiscommando's voor Docker, samen met een kort
 ### Docker run
 Functie: Dit commando wordt gebruikt om een container te maken en te starten op basis van een specifieke Docker-image.
 Gebruik: Het basisgebruik van docker run is als volgt:
+
+`docker run [opties] [image][:tag] [commando] [argumenten]
+`
+
 
 
