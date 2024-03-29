@@ -18,8 +18,8 @@ Een Dockerfile is een tekstbestand met een reeks instructies die Docker vertelle
 ![Dockerfile](https://miro.medium.com/v2/resize:fit:940/1*wDC9bAk_EJP4D_6pU5VNgQ.png)
 
 ## Wat is een Docker Hub?
-Docker Hub is een gecentraliseerde repository voor het delen en distribueren van Docker-images. Het bevat duizenden openbare images die direct kunnen worden gebruikt, evenals tools voor het bouwen, testen en implementeren van Docker-images.
-![Dockerhub](https://www.javainuse.com/static/dock-8-11-min.JPG)
+Docker Hub is een gecentraliseerde repository voor het delen en distribueren van Docker-images. Het bevat duizenden openbare images die direct kunnen worden gebruikt, evenals tools voor het bouwen, testen en implementeren van Docker-images. ![Dockerhub](https://www.javainuse.com/static/dock-8-11-min.JPG)
+
 
 Door deze concepten te begrijpen en te gebruiken, kunnen ontwikkelaars en operators applicaties snel ontwikkelen, testen en implementeren, terwijl ze profiteren van de flexibiliteit en efficiëntie van containerisatie.
 
