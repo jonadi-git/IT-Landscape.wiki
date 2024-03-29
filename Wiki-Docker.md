@@ -44,14 +44,25 @@ De installatiestappen kunnen variëren afhankelijk van de Linux-distributie die 
 
 1. Open een terminalvenster.
 2. Voer de volgende commando's uit om Docker te installeren:
-`sudo apt-get update
-sudo apt-get install docker-ce docker-ce-cli containerd.io`
+```
+sudo apt-get update
+
+```
+```
+sudo apt-get install docker-ce docker-ce-cli containerd.io
+```
 
 3. Start de Docker-service met het volgende commando:
-`sudo systemctl start docker`
+```
+sudo systemctl start docker
+
+```
 
 4. Voeg uw gebruiker toe aan de docker-groep, zodat u Docker-opdrachten zonder sudo kunt uitvoeren:
- `sudo usermod -aG docker $USER`
+```
+sudo usermod -aG docker $USER
+
+```
 
 5. Log uit en log opnieuw in om de groepsinstellingen toe te passen.
 
@@ -72,27 +83,28 @@ Gebruik: Het basisgebruik van docker run is als volgt:
 
 ## Wat is een Dockerfile
 Een Dockerfile is een tekstbestand dat een set instructies bevat waarmee Docker-images kunnen worden gebouwd. Deze instructies worden in chronologische volgorde uitgevoerd om de configuratie van de image te definiëren. Een Dockerfile kan verschillende acties bevatten, zoals het installeren van software, het kopiëren van bestanden naar de image, het instellen van omgevingsvariabelen en het specificeren van het uitvoerbare commando dat moet worden uitgevoerd wanneer een container wordt gestart op basis van de image.
+```
+# Gebruik een officiële Node.js-runtime als base image
+FROM node:18
 
-`# Gebruik een officiële Node.js-runtime als base image`
-`FROM node:18`
+# Configureer de werkmap binnen de container
+WORKDIR /usr/src/app
 
-`# Configureer de werkmap binnen de container`
-`WORKDIR /usr/src/app`
+# Kopieer package.json en package-lock.json naar de werkmap
+COPY package*.json ./
 
-`# Kopieer package.json en package-lock.json naar de werkmap`
-`COPY package*.json ./`
+# Installeer Node.js dependencies
+RUN npm install
 
-`# Installeer Node.js dependencies`
-`RUN npm install`
+# Kopieer de rest van de applicatiecode naar de werkmap
+COPY . .
 
-`# Kopieer de rest van de applicatiecode naar de werkmap`
-`COPY . .`
+# Open de poort waarop je Express-applicatie luistert
+EXPOSE 3000
 
-`# Open de poort waarop je Express-applicatie luistert`
-`EXPOSE 3000`
-
-`# Opdracht om de applicatie uit te voeren wanneer de container wordt gestart`
-`CMD ["node", "src/server.js"]`
+# Opdracht om de applicatie uit te voeren wanneer de container wordt gestart
+CMD ["node", "src/server.js"]
+```
 
 Deze Dockerfile definieert de stappen voor het bouwen van een Docker-image voor een Node.js-applicatie. Laten we elke stap eens bekijken:
 
@@ -116,29 +128,30 @@ Samengevat bouwt deze Dockerfile een image op basis van Node.js, installeert het
 Docker Compose is een tool waarmee je eenvoudig meerdere Docker-containers kunt definiëren, configureren en beheren als één enkele applicatie. Het stelt je in staat om de configuratie van deze containers te definiëren in een enkel YAML-bestand genaamd docker-compose.yml. Met Docker Compose kun je snel en efficiënt complexe omgevingen met meerdere services opzetten, zoals een ontwikkelingsomgeving of een productieomgeving.
 
 Hier is een voorbeeld van een eenvoudig docker-compose.yml-bestand. Dit docker-compose.yml-bestand definieert een omgeving met twee services: een applicatieserver (app) en een MongoDB-database (mongodb).
+```
+version: '3'
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    depends_on:
+      - mongodb
+    networks:
+      - app-network
 
-`version: 3`
-`services:`
-  `app:`
-    `build: .`
-    `ports:`
-      `- "3000:3000"`
-    `depends_on:`
-      `- mongodb`
-    `networks:`
-      `- app-network`
+  mongodb:
+    image: mongo
+    restart: always
+    environment:
+      MONGO_INITDB_DATABASE: it-landscape
+    networks:
+      - app-network
 
-  `mongodb:`
-    `image: mongo`
-    `restart: always`
-    `environment:`
-      `MONGO_INITDB_DATABASE: it-landscape`
-    `networks:`
-      `- app-network`
-
-`networks:`
-  `app-network:`
-    `driver: bridge`
+networks:
+  app-network:
+    driver: bridge
+```
 
 
 
