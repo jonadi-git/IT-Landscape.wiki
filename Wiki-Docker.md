@@ -96,19 +96,19 @@ Een Dockerfile is een tekstbestand dat een set instructies bevat waarmee Docker-
 
 Deze Dockerfile definieert de stappen voor het bouwen van een Docker-image voor een Node.js-applicatie. Laten we elke stap eens bekijken:
 
-FROM node:18: Dit definieert het startpunt van onze Docker-image. We gebruiken de officiële Node.js-runtime image met tag 18 als basis. Dit betekent dat onze image zal voortbouwen op een bestaande image van Node.js versie 18.
+> FROM node:18: Dit definieert het startpunt van onze Docker-image. We gebruiken de officiële Node.js-runtime image met tag 18 als basis. Dit betekent dat onze image zal voortbouwen op een bestaande image van Node.js versie 18.
 
-WORKDIR /usr/src/app: Dit stelt de werkmap in de container in waar alle volgende opdrachten zullen worden uitgevoerd. In dit geval wordt de werkmap ingesteld op /usr/src/app.
+> WORKDIR /usr/src/app: Dit stelt de werkmap in de container in waar alle volgende opdrachten zullen worden uitgevoerd. In dit geval wordt de werkmap ingesteld op /usr/src/app.
 
-COPY package*.json ./: Dit kopieert de package.json en package-lock.json bestanden van de host naar de werkmap in de container. Dit is de eerste stap in het bouwproces om de Node.js dependencies te installeren.
+> COPY package*.json ./: Dit kopieert de package.json en package-lock.json bestanden van de host naar de werkmap in de container. Dit is de eerste stap in het bouwproces om de Node.js dependencies te installeren.
 
-RUN npm install: Deze opdracht wordt uitgevoerd tijdens het bouwproces van de image en installeert de Node.js dependencies die zijn gespecificeerd in de package.json van de applicatie.
+> RUN npm install: Deze opdracht wordt uitgevoerd tijdens het bouwproces van de image en installeert de Node.js dependencies die zijn gespecificeerd in de package.json van de applicatie.
 
-COPY . .: Dit kopieert alle bestanden van de huidige directory (van de host) naar de werkmap in de container. Hiermee worden alle bestanden van de applicatie naar de image gekopieerd.
+> COPY . .: Dit kopieert alle bestanden van de huidige directory (van de host) naar de werkmap in de container. Hiermee worden alle bestanden van de applicatie naar de image gekopieerd.
 
-EXPOSE 3000: Hiermee wordt poort 3000 opengesteld binnen de container. Dit is de poort waarop de Express-applicatie zal luisteren.
+> EXPOSE 3000: Hiermee wordt poort 3000 opengesteld binnen de container. Dit is de poort waarop de Express-applicatie zal luisteren.
 
-CMD ["node", "src/server.js"]: Dit stelt de standaardopdracht in die wordt uitgevoerd wanneer de container wordt gestart. In dit geval start het de Node.js-server door het src/server.js-bestand uit te voeren met behulp van Node.js.
+> CMD ["node", "src/server.js"]: Dit stelt de standaardopdracht in die wordt uitgevoerd wanneer de container wordt gestart. In dit geval start het de Node.js-server door het src/server.js-bestand uit te voeren met behulp van Node.js.
 
 Samengevat bouwt deze Dockerfile een image op basis van Node.js, installeert het de nodige dependencies, kopieert de applicatiecode naar de image, exposeert de juiste poort en definieert de opdracht om de applicatie uit te voeren wanneer de container wordt gestart.
 
