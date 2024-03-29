@@ -27,7 +27,7 @@ Hier zijn stapsgewijze instructies voor het opstarten van WordPress via Docker:
 > Stap 3: Maak een docker-compose.yml bestand
 > Maak een bestand genaamd docker-compose.yml in je projectmap en voeg de volgende inhoud toe:
 
-`version: '3.1'`
+````version: '3.1'`
 
 `services:`
 
@@ -57,7 +57,7 @@ Hier zijn stapsgewijze instructies voor het opstarten van WordPress via Docker:
 
 `volumes:`
   `wordpress:`
-  `db:`
+  `db:```
 
 Dit docker-compose-bestand zal een MySQL-container en een WordPress-container opzetten en ze aan elkaar koppelen.
 
@@ -68,3 +68,13 @@ Dit docker-compose-bestand zal een MySQL-container en een WordPress-container op
 > Stap 5: Toegang tot WordPress
 > Ga naar je webbrowser en navigeer naar http://localhost:8000 om de WordPress-installatiepagina te openen.
 > Volg de instructies op het scherm om WordPress te configureren.
+
+### Problemen bij het opstarten van WordPress?
+Als je problemen ondervindt tijdens het opstartproces, zijn hier enkele bronnen waar je hulp kunt vinden:
+
+* Officiële Docker-documentatie
+* WordPress Docker Hub-pagina
+* [Stack Overflow](https://stackoverflow.com/) - Een community van ontwikkelaars waar je vragen kunt stellen en antwoorden kunt vinden over allerlei technische problemen.
+* [Easy Local WordPress Setup in 5 Minutes with Docker!](https://www.youtube.com/watch?v=gEceSAJI_3s)
+
+Met deze bronnen en de bovenstaande instructies zou je WordPress moeten kunnen opstarten via Docker zonder al te veel problemen.
