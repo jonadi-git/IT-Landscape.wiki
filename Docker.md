@@ -1,4 +1,5 @@
-# Docker
+# Wiki Docker
+Lorem ipsum
 
 ## Wat is docker?
 Docker is een platform dat wordt gebruikt voor het ontwikkelen, implementeren en uitvoeren van applicaties in zogenaamde containers. Containers zijn lichtgewicht, draagbare en zelfstandige uitvoerbare eenheden die de applicatie en alle benodigde afhankelijkheden bevatten.
