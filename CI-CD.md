@@ -1,5 +1,5 @@
-##  Wiki CI/CD
-Welkom bij de CI/CD Wiki. Deze documentatie geeft een overzicht van Continuous Integration (CI) en Continuous Deployment (CD) processen, en hoe deze te implementeren in je project.
+# Wiki CI/CD 
+Welkom bij de Wiki CI/CD. Deze documentatie geeft een overzicht van Continuous Integration (CI) en Continuous Deployment (CD) processen, en hoe deze te implementeren in je project.
 
 ***
 ## Wat is CI?
