@@ -54,7 +54,7 @@ Hoe CI/CD integreren in je Project?
 3. Automatische Tests: Schrijf en configureer automatische tests.
 4. Deployment Scripts: Schrijf scripts voor het automatisch deployen van je code.
 
-'''
+```
 language: python
 
 python:
@@ -72,4 +72,4 @@ deploy:
   app: your-heroku-app-name
   on:
     repo: your-github-username/your-repository
-'''
+```
