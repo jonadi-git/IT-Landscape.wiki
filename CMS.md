@@ -1,3 +1,5 @@
+## Wiki CMS
+Lorem ipsum
 ## Gekozen CMS?
 Ik heb WordPress gekozen als CMS. WordPress is een van de meest populaire content management systemen ter wereld en wordt gebruikt door miljoenen websites. Heb voor WordPress gekozen omdat het wordt geprezen om zijn gebruiksvriendelijkheid, flexibiliteit en uitgebreide gemeenschapsondersteuning.
 
