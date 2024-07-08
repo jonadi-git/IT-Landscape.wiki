@@ -15,6 +15,7 @@ Een image is een alleen lezen sjabloon met instructies voor het maken van een co
 
 ## Wat is een Dockerfile?
 Een Dockerfile is een tekstbestand met een reeks instructies die Docker vertellen hoe een image moet worden gebouwd. Het bevat commando's zoals het installeren van software, kopiëren van bestanden en instellen van omgevingsvariabelen.
+
 ![Dockerfile](https://miro.medium.com/v2/resize:fit:940/1*wDC9bAk_EJP4D_6pU5VNgQ.png)
 
 ## Wat is een Docker Hub?
@@ -108,19 +109,19 @@ CMD ["node", "src/server.js"]
 
 Deze Dockerfile definieert de stappen voor het bouwen van een Docker-image voor een Node.js-applicatie. Laten we elke stap eens bekijken:
 
-> FROM node:18: Dit definieert het startpunt van onze Docker-image. We gebruiken de officiële Node.js-runtime image met tag 18 als basis. Dit betekent dat onze image zal voortbouwen op een bestaande image van Node.js versie 18.
+* FROM node:18: Dit definieert het startpunt van onze Docker-image. We gebruiken de officiële Node.js-runtime image met tag 18 als basis. Dit betekent dat onze image zal voortbouwen op een bestaande image van Node.js versie 18.`
 
-> WORKDIR /usr/src/app: Dit stelt de werkmap in de container in waar alle volgende opdrachten zullen worden uitgevoerd. In dit geval wordt de werkmap ingesteld op /usr/src/app.
+* WORKDIR /usr/src/app: Dit stelt de werkmap in de container in waar alle volgende opdrachten zullen worden uitgevoerd. In dit geval wordt de werkmap ingesteld op /usr/src/app.`
 
-> COPY package*.json ./: Dit kopieert de package.json en package-lock.json bestanden van de host naar de werkmap in de container. Dit is de eerste stap in het bouwproces om de Node.js dependencies te installeren.
+* COPY package*.json ./: Dit kopieert de package.json en package-lock.json bestanden van de host naar de werkmap in de container. Dit is de eerste stap in het bouwproces om de Node.js dependencies te installeren.`
 
-> RUN npm install: Deze opdracht wordt uitgevoerd tijdens het bouwproces van de image en installeert de Node.js dependencies die zijn gespecificeerd in de package.json van de applicatie.
+* RUN npm install: Deze opdracht wordt uitgevoerd tijdens het bouwproces van de image en installeert de Node.js dependencies die zijn gespecificeerd in de package.json van de applicatie.`
 
-> COPY . .: Dit kopieert alle bestanden van de huidige directory (van de host) naar de werkmap in de container. Hiermee worden alle bestanden van de applicatie naar de image gekopieerd.
+* COPY . .: Dit kopieert alle bestanden van de huidige directory (van de host) naar de werkmap in de container. Hiermee worden alle bestanden van de applicatie naar de image gekopieerd.`
 
-> EXPOSE 3000: Hiermee wordt poort 3000 opengesteld binnen de container. Dit is de poort waarop de Express-applicatie zal luisteren.
+* EXPOSE 3000: Hiermee wordt poort 3000 opengesteld binnen de container. Dit is de poort waarop de Express-applicatie zal luisteren.`
 
-> CMD ["node", "src/server.js"]: Dit stelt de standaardopdracht in die wordt uitgevoerd wanneer de container wordt gestart. In dit geval start het de Node.js-server door het src/server.js-bestand uit te voeren met behulp van Node.js.
+* CMD ["node", "src/server.js"]: Dit stelt de standaardopdracht in die wordt uitgevoerd wanneer de container wordt gestart. In dit geval start het de Node.js-server door het src/server.js-bestand uit te voeren met behulp van Node.js.`
 
 Samengevat bouwt deze Dockerfile een image op basis van Node.js, installeert het de nodige dependencies, kopieert de applicatiecode naar de image, exposeert de juiste poort en definieert de opdracht om de applicatie uit te voeren wanneer de container wordt gestart.
 
@@ -157,25 +158,25 @@ networks:
 
 Laten we de belangrijkste onderdelen van dit bestand bekijken:
 
-> version: '3': Dit geeft de versie van Docker Compose aan die wordt gebruikt in het bestand. In dit geval is het versie 3.
+* version: '3': Dit geeft de versie van Docker Compose aan die wordt gebruikt in het bestand. In dit geval is het versie 3.
 
-> services: Dit is een sectie waarin de verschillende services worden gedefinieerd die je wilt opzetten.
+* services: Dit is een sectie waarin de verschillende services worden gedefinieerd die je wilt opzetten.
 
-> app: Dit definieert de applicatieserver-service. Enkele belangrijke aspecten zijn:
+* app: Dit definieert de applicatieserver-service. Enkele belangrijke aspecten zijn:
 
-> build: .: Dit vertelt Docker Compose om de Dockerfile in de huidige directory te gebruiken om de image voor de applicatieserver te bouwen.
-> ports: - "3000:3000": Dit koppelt poort 3000 van de host aan poort 3000 van de container, waardoor de applicatie beschikbaar wordt op poort 3000 van de host.
-> depends_on: - mongodb: Dit geeft aan dat de applicatieserver-service afhankelijk is van de MongoDB-service. Dit betekent dat de MongoDB-service eerst moet worden gestart voordat de applicatieserver wordt gestart.
-> networks: - app-network: Dit voegt de applicatieserver-service toe aan het aangepaste netwerk genaamd "app-network".
-> mongodb: Dit definieert de MongoDB-service. Enkele belangrijke aspecten zijn:
+* build: .: Dit vertelt Docker Compose om de Dockerfile in de huidige directory te gebruiken om de image voor de applicatieserver te bouwen.
+* ports: - "3000:3000": Dit koppelt poort 3000 van de host aan poort 3000 van de container, waardoor de applicatie beschikbaar wordt op poort 3000 van de host.
+* depends_on: - mongodb: Dit geeft aan dat de applicatieserver-service afhankelijk is van de MongoDB-service. Dit betekent dat de MongoDB-service eerst moet worden gestart voordat de applicatieserver wordt gestart.
+* networks: - app-network: Dit voegt de applicatieserver-service toe aan het aangepaste netwerk genaamd "app-network".
+* mongodb: Dit definieert de MongoDB-service. Enkele belangrijke aspecten zijn:
 
-> image: mongo: Dit geeft aan dat de officiële MongoDB-image moet worden gebruikt voor deze service.
-> restart: always: Dit zorgt ervoor dat de MongoDB-container altijd opnieuw wordt gestart als deze stopt.
-> environment: MONGO_INITDB_DATABASE: it-landscape: Dit stelt een omgevingsvariabele in die wordt gebruikt om de naam van de initiële database in MongoDB aan te geven.
-> networks: - app-network: Dit voegt de MongoDB-service toe aan hetzelfde aangepaste netwerk genaamd "app-network".
-> networks: Dit definieert aangepaste netwerken die door de services worden gebruikt om met elkaar te communiceren.
+* image: mongo: Dit geeft aan dat de officiële MongoDB-image moet worden gebruikt voor deze service.
+* restart: always: Dit zorgt ervoor dat de MongoDB-container altijd opnieuw wordt gestart als deze stopt.
+* environment: MONGO_INITDB_DATABASE: it-landscape: Dit stelt een omgevingsvariabele in die wordt gebruikt om de naam van de initiële database in MongoDB aan te geven.
+* networks: - app-network: Dit voegt de MongoDB-service toe aan hetzelfde aangepaste netwerk genaamd "app-network".
+* networks: Dit definieert aangepaste netwerken die door de services worden gebruikt om met elkaar te communiceren.
 
-> app-network: Dit definieert een aangepast brugnetwerk genaamd "app-network", dat wordt gebruikt door zowel de applicatieserver- als de MongoDB-service
+* app-network: Dit definieert een aangepast brugnetwerk genaamd "app-network", dat wordt gebruikt door zowel de applicatieserver- als de MongoDB-service
 
 Dit docker-compose.yml-bestand  zorgt ervoor dat een applicatieserver en een MongoDB-database worden opgezet als containers, waarbij ze met elkaar kunnen communiceren via het aangepaste netwerk "app-network". De applicatieserver kan worden bereikt op poort 3000 van de host, terwijl de MongoDB-database intern wordt gebruikt door de applicatieserver-service.
 
