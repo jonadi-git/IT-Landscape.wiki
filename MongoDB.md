@@ -1,5 +1,5 @@
 # Wiki MongoDB
-Lorem ipsum
+Welkom bij de MongoDB Wiki. Deze documentatie biedt een overzicht van MongoDB, inclusief installatie-instructies, basiscommando's, en belangrijke concepten.
 
 ***
 
