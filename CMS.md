@@ -1,5 +1,5 @@
 # Wiki CMS
-Welkom bij de Wiki CMS. Deze documentatie biedt een overzicht van CMS, inclusief installatie-instructies, basiscommando's, en belangrijke concepten.
+Welkom bij de Wiki CMS. Deze documentatie biedt een overzicht van CMS, biedt ontwikkelaars, gebruikers en bijdragers uitgebreide informatie over het opzetten, gebruiken en bijdragen aan ons CMS, inclusief installatie-instructies, configuratiehandleidingen, en functiebeschrijvingen.
 
 ***
 
