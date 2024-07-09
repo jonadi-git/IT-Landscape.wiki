@@ -37,14 +37,15 @@ Door deze concepten te begrijpen en te gebruiken, kunnen ontwikkelaars en operat
 2. Dubbelklik op het gedownloade installatiebestand om het installatieproces te starten.
 3. Volg de instructies op het scherm om Docker Desktop te installeren.
 4. Nadat de installatie is voltooid, start u Docker Desktop vanuit het menu Start.
+**Als er problemen ondervinden volg het op deze [link](https://docs.docker.com/desktop/install/windows-install/)**
 
 ## MacOS
 1. Ga naar de officiële Docker-website en download Docker Desktop voor Mac: [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 2. Dubbelklik op het gedownloade installatiebestand om het installatieproces te starten.
 3. Sleep het Docker-pictogram naar de map Toepassingen om het te installeren.
 4. Open Docker Desktop vanuit de map Toepassingen of via Spotlight-zoek.
+**Als er problemen ondervinden volg het op deze [Link](https://docs.docker.com/desktop/install/mac-install/)**
 
-## Linux
 De installatiestappen kunnen variëren afhankelijk van de Linux-distributie die je gebruikt. Hier zijn algemene stappen voor het installeren van Docker op een Debian/Ubuntu-gebaseerde distributie:
 
 1. Open een terminalvenster.
@@ -70,6 +71,8 @@ sudo usermod -aG docker $USER
 ```
 
 5. Log uit en log opnieuw in om de groepsinstellingen toe te passen.
+
+**Als er problemen ondervinden volg het op deze[Link](https://docs.docker.com/desktop/install/linux-install/)**
 
 ### Verwijzing naar bronnen waar je hulp kan vinden als er problemen ondervinden bij het installatieproces.
 * Officiële Docker-documentatie
