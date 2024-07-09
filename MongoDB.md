@@ -30,6 +30,79 @@ cd mongo-docker
 code .
 ```
 
-### Stap 2: Maak een file aan in VisualStudioCode in de folder mongo-docker
+***
+
+### Stap 2: Maak een bestand aan in VisualStudioCode in de map mongo-docker
 <img width="214" alt="image" src="https://github.com/jonadi-git/IT-Landscape/assets/115789318/ea379803-d542-4d04-9123-76efda7aaeb5">
 
+***
+
+### Stap 3: MongoDB configuratie in het 'docker-compose.yml' bestand
+open het bestand 'docker-compose.yml' in de map mongo-docker en schrijf volgende commando's:
+
+```
+version: '3.8'
+
+services:
+  mongo:
+    image: mongo:latest
+    container_name: mongodb
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: password
+    ports:
+      - 27017:27017
+    volumes:
+      - ./database-data:/data/db
+
+```
+
+### Uitleg over de configuratie:
+
+* **version: '3.8':**
+Dit geeft de versie van het Docker Compose bestand aan. Versie 3.8 biedt ondersteuning voor een breed scala aan functies en is compatibel met recente Docker Engine versies.
+
+* **services:**
+Hier definieer je de verschillende services die deel uitmaken van je applicatie. In dit geval is er slechts één service, genaamd mongo.
+
+* **mongo:**
+Dit is de naam van de service. Het definieert de configuratie voor een MongoDB instance.
+
+* **image: mongo:latest:**
+Dit specificeert de Docker image die wordt gebruikt om de container te maken. mongo:latest betekent dat de nieuwste versie van de MongoDB image van Docker Hub wordt gebruikt.
+
+* **container_name: mongodb:**
+Hiermee geef je een naam aan de container. In dit geval wordt de container mongodb genoemd. Dit maakt het gemakkelijker om de container te identificeren bij het uitvoeren van Docker commando's.
+
+* **restart: unless-stopped:**
+Deze instelling bepaalt het herstartbeleid van de container. unless-stopped betekent dat de container automatisch opnieuw wordt gestart als deze crasht of als Docker opnieuw wordt opgestart, tenzij de container expliciet wordt gestopt door de gebruiker.
+
+* **environment:**
+Hier definieer je omgevingsvariabelen die worden doorgegeven aan de container.
+
+* **MONGO_INITDB_ROOT_USERNAME: root:** Dit stelt de root gebruikersnaam in voor de MongoDB instance.
+* **MONGO_INITDB_ROOT_PASSWORD: password:** Dit stelt het wachtwoord in voor de root gebruiker van de MongoDB instance.
+* **ports:**
+Dit deel van de configuratie maakt poorten op de host machine beschikbaar voor de container en verbindt ze met poorten binnen de container.
+
+* **27017:27017:** Dit betekent dat poort 27017 op de host machine wordt gekoppeld aan poort 27017 in de container. MongoDB luistert standaard op poort 27017, dus dit maakt het mogelijk om verbinding te maken met MongoDB via localhost:27017 vanaf de host machine.
+* **volumes:**
+Hier geef je aan welke volumes moeten worden gekoppeld aan de container. Volumes worden gebruikt voor het persistent opslaan van data, zodat data niet verloren gaat wanneer de container wordt gestopt of verwijderd.
+
+* **./database-data:/data/db:** Dit koppelt de database-data directory op de host machine aan de /data/db directory in de container. MongoDB slaat standaard zijn databasebestanden op in /data/db, dus dit zorgt ervoor dat de databasebestanden worden opgeslagen op de host machine in de database-data directory. Hierdoor blijven je gegevens behouden, zelfs als de container opnieuw wordt opgestart of verwijderd.
+
+***
+### Stap 4: Run de mongo-docker container
+Ga terug naar je terminal en voer volgende commando om de mongo-docker container te runnen:
+
+```
+# Docker container laten runnen
+docker-compose up -d
+```
+
+
+
+***
+## MongoDB in Visual Studio Code
+![image](https://github.com/jonadi-git/IT-Landscape/assets/115789318/8b6aa074-bcd3-4bc9-b627-4954ac5eafcd)
