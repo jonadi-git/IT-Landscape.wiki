@@ -162,12 +162,15 @@ Vervolgens wordt vanaf de host machine localhost:27017 gekoppeld aan de poort 27
 ***
 Nu ga je naar de tab `Authentication` en in de `Authentication Method` kies je voor `Username/Password`
 
-Tenslotte gebruik je de gegevens die je hebt opgeslagen om het volgende in te vullen:
+Vul nu de gegevens in die je had gekzen  om het volgende in te vullen:
+
 `Username: root`
+
 `Password: password`
 
-![image](https://github.com/jonadi-git/IT-Landscape/assets/115789318/802e415a-1599-404f-ad1a-52122d2e227f)
+![image](https://github.com/jonadi-git/IT-Landscape/assets/115789318/64d1ccb7-825e-47a1-b692-11a2ce759318)
 
+Tenslotte klik je op `Save&Connect`
 
 ***
 Na het invullen krijg je onderaan een melding te zien dat je succesvol verbonden bent
