@@ -136,6 +136,14 @@ Nu heb je twee opties:
 
 ![image](https://github.com/jonadi-git/IT-Landscape/assets/115789318/626e4f76-2a46-446e-845c-0bb94d824152)
 
-Als je voor de tweede optie hebt gekozen, om een databank aan te maken volg je de volgende stappen.
+> **Als je voor de tweede optie hebt gekozen, om een databank aan te maken dan volg je de deze stappen.**
 ***
 ## Hoe maak  je een databank aan met 'open form'
+
+Eerst klik je op 'open form'
+
+![image](https://github.com/jonadi-git/IT-Landscape/assets/115789318/626e4f76-2a46-446e-845c-0bb94d824152)
+
+Daarna klik je op 'Advanced connection options'
+
+![image](https://github.com/jonadi-git/IT-Landscape/assets/115789318/62726aeb-627c-440a-a09b-9874000c3a98)
