@@ -14,3 +14,4 @@ Belangrijkste Kenmerken:
 
 ***
 ## Hoe via Docker Compose een MongoDB databank opzetten?
+### Stap 1: Maak een project folder aan in je terminal
