@@ -147,3 +147,9 @@ Eerst klik je op 'open form'
 Daarna klik je op 'Advanced connection options'
 
 ![image](https://github.com/jonadi-git/IT-Landscape/assets/115789318/62726aeb-627c-440a-a09b-9874000c3a98)
+
+In **General** is de `Connection String Scheme` `mongodb`
+
+Vervolgens is de Host 
+![image](https://github.com/jonadi-git/IT-Landscape/assets/115789318/bf62a182-484f-48de-bf92-d331dbc20c3a)
+
