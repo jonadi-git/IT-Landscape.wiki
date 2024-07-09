@@ -170,11 +170,15 @@ Vul nu de gegevens in die je had gekzen  om het volgende in te vullen:
 
 ![image](https://github.com/jonadi-git/IT-Landscape/assets/115789318/64d1ccb7-825e-47a1-b692-11a2ce759318)
 
-Tenslotte klik je op `Save&Connect`
+Tenslotte klik je op `Save & Connect`
 
 ***
-Na het invullen krijg je onderaan een melding te zien dat je succesvol verbonden bent
+Na het invullen krijg je onderaan een melding te zien dat je succesvol verbonden bent.
 
 ![image](https://github.com/jonadi-git/IT-Landscape/assets/115789318/96bfeca5-a058-4864-88d5-59079cd79278)
+
+Wanneer je op het mongoDB icoontje klikt in de activiteitenbalk, krijg je je `connections` te zien
+
+![image](https://github.com/jonadi-git/IT-Landscape/assets/115789318/93f0efa0-8581-4927-888c-ba1583627d5c)
 
 
