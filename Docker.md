@@ -1,5 +1,5 @@
 # Wiki Docker
-Lorem ipsum
+Welkom bij de Wiki Docker. Deze documentatie biedt een overzicht van Docker, inclusief installatie-instructies, basiscommando's, en belangrijke concepten.
 
 ***
 
