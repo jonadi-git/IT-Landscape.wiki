@@ -105,4 +105,14 @@ docker-compose up -d
 
 ***
 ## MongoDB in Visual Studio Code
+### Stap 1: Open Visual Studio Code
+Open Visual Studio Code 
+Daarna ga je naar extensie:
+
 ![image](https://github.com/jonadi-git/IT-Landscape/assets/115789318/8b6aa074-bcd3-4bc9-b627-4954ac5eafcd)
+
+***
+
+### Stap 2: Download MongoDB for Vscode
+Installeer de extensie
+![image](https://github.com/jonadi-git/IT-Landscape/assets/115789318/89508740-6d55-40a7-93ac-d1f471eb16b4)
