@@ -15,3 +15,21 @@ Belangrijkste Kenmerken:
 ***
 ## Hoe via Docker Compose een MongoDB databank opzetten?
 ### Stap 1: Maak een project folder aan in je terminal
+```
+# Maak een directory aan
+mkdir mongo-docker
+```
+
+```
+# Ga naar de directory die je hebt gemaakt
+cd mongo-docker
+```
+
+```
+# Open de foler in VisualStudioCode
+code .
+```
+
+### Stap 2: Maak een file aan in VisualStudioCode in de folder mongo-docker
+<img width="214" alt="image" src="https://github.com/jonadi-git/IT-Landscape/assets/115789318/ea379803-d542-4d04-9123-76efda7aaeb5">
+
