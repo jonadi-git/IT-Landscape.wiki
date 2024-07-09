@@ -1,5 +1,5 @@
 # Wiki CMS
-Lorem ipsum
+Welkom bij de Wiki CMS. Deze documentatie biedt een overzicht van CMS, inclusief installatie-instructies, basiscommando's, en belangrijke concepten.
 
 ***
 
