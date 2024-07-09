@@ -140,29 +140,29 @@ Nu heb je twee opties:
 ***
 ## Hoe maak  je een databank aan met 'open form'
 
-Eerst klik je op 'open form'
+1. Eerst klik je op 'open form'
 
 ![image](https://github.com/jonadi-git/IT-Landscape/assets/115789318/626e4f76-2a46-446e-845c-0bb94d824152)
 
 ***
 
-Daarna klik je op 'Advanced connection options'
+2. Daarna klik je op 'Advanced connection options'
 
 ![image](https://github.com/jonadi-git/IT-Landscape/assets/115789318/62726aeb-627c-440a-a09b-9874000c3a98)
 
 ***
 
-In `General` in de tab `Connection String Scheme` kies je voor `mongodb`
+3. In `General` in de tab `Connection String Scheme` kies je voor `mongodb`
 
-Vervolgens wordt vanaf de host machine localhost:27017 gekoppeld aan de poort 27017 in de container.
+4. In `Host` wordt vervolgens vanaf de host machine localhost:27017 gekoppeld aan de poort 27017 in de container.
 
 ![image](https://github.com/jonadi-git/IT-Landscape/assets/115789318/bf62a182-484f-48de-bf92-d331dbc20c3a)
 
 
 ***
-Nu ga je naar de tab `Authentication` en in de `Authentication Method` kies je voor `Username/Password`
+5. Nu ga je naar de tab `Authentication` en in de `Authentication Method` kies je voor `Username/Password`
 
-Vul nu de gegevens in die je had gekzen  om het volgende in te vullen:
+6. Vul nu de gegevens in die je had gekzen  om het volgende in te vullen:
 
 `Username: root`
 
@@ -170,7 +170,7 @@ Vul nu de gegevens in die je had gekzen  om het volgende in te vullen:
 
 ![image](https://github.com/jonadi-git/IT-Landscape/assets/115789318/64d1ccb7-825e-47a1-b692-11a2ce759318)
 
-Tenslotte klik je op `Save & Connect`
+7. Tenslotte klik je op `Save & Connect`
 
 ***
 Na het invullen krijg je onderaan een melding te zien dat je succesvol verbonden bent.
