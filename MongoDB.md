@@ -152,7 +152,7 @@ Daarna klik je op 'Advanced connection options'
 
 ***
 
-In **General** in de tab Connection String Scheme kies je voor `mongodb`
+In `General` in de tab `Connection String Scheme` kies je voor `mongodb`
 
 Vervolgens wordt vanaf de host machine localhost:27017 gekoppeld aan de poort 27017 in de container.
 
@@ -161,6 +161,10 @@ Vervolgens wordt vanaf de host machine localhost:27017 gekoppeld aan de poort 27
 
 ***
 Nu ga je naar de tab `Authentication` en in de `Authentication Method` kies je voor `Username/Password`
+
+Tenslotte gebruik je de gegevens die je hebt opgeslagen om het volgende in te vullen:
+`Username: root`
+`Password: password`
 
 ![image](https://github.com/jonadi-git/IT-Landscape/assets/115789318/802e415a-1599-404f-ad1a-52122d2e227f)
 
