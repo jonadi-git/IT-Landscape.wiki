@@ -11,26 +11,26 @@ WordPress is gebaseerd op PHP, een populaire server-side programmeertaal, en maa
 
 Belangrijke concepten binnen WordPress zijn:
 
-1. Themes (thema's): Deze bepalen het uiterlijk en de vormgeving van een WordPress-website. Er zijn duizenden gratis en premium thema's beschikbaar, variërend van eenvoudige blogs tot geavanceerde zakelijke websites.
+* Themes (thema's): Deze bepalen het uiterlijk en de vormgeving van een WordPress-website. Er zijn duizenden gratis en premium thema's beschikbaar, variërend van eenvoudige blogs tot geavanceerde zakelijke websites.
 
-2. Plugins: Plugins breiden de functionaliteit van WordPress uit. Er zijn plugins beschikbaar voor bijna elke denkbare functie, van SEO-optimalisatie tot e-commerce en beveiliging.
+* Plugins: Plugins breiden de functionaliteit van WordPress uit. Er zijn plugins beschikbaar voor bijna elke denkbare functie, van SEO-optimalisatie tot e-commerce en beveiliging.
 
-3. Editor: WordPress heeft een intuïtieve editor waarmee gebruikers inhoud kunnen maken en bewerken met behulp van een visuele interface, vergelijkbaar met een tekstverwerker. Het biedt ook de mogelijkheid om rechtstreeks in HTML te werken voor meer geavanceerde bewerkingen.
+* Editor: WordPress heeft een intuïtieve editor waarmee gebruikers inhoud kunnen maken en bewerken met behulp van een visuele interface, vergelijkbaar met een tekstverwerker. Het biedt ook de mogelijkheid om rechtstreeks in HTML te werken voor meer geavanceerde bewerkingen.
 
-4. Widgets en zijbalken: Widgets zijn kleine blokken inhoud die gebruikers kunnen toevoegen aan zijbalken, voetteksten en andere widgetgebieden van hun WordPress-thema. Ze kunnen worden gebruikt voor zaken als recente berichten, kalenders, sociale media feeds en meer.
+* Widgets en zijbalken: Widgets zijn kleine blokken inhoud die gebruikers kunnen toevoegen aan zijbalken, voetteksten en andere widgetgebieden van hun WordPress-thema. Ze kunnen worden gebruikt voor zaken als recente berichten, kalenders, sociale media feeds en meer.
 
 ## Opstart Intructies voor Wordpress via Docker
 
 Hier zijn stapsgewijze instructies voor het opstarten van WordPress via Docker:
 
-> Stap 1: Installeer Docker
-> Als je Docker nog niet hebt geïnstalleerd, kun je de installatie-instructies vinden op de officiële Docker-website: Docker Installatiehandleiding.
+### Stap 1: Installeer Docker
+Als je Docker nog niet hebt geïnstalleerd, kun je de installatie-instructies vinden op de officiële Docker-website: Docker Installatiehandleiding.
 
-> Stap 2: Maak een nieuw projectmap
-> Maak een nieuwe map op je computer waarin je WordPress-bestanden zullen worden opgeslagen. Bijvoorbeeld: mijn_wordpress_project.
+### Stap 2: Maak een nieuw projectmap
+Maak een nieuwe map op je computer waarin je WordPress-bestanden zullen worden opgeslagen. Bijvoorbeeld: mijn_wordpress_project.
 
-> Stap 3: Maak een docker-compose.yml bestand
-> Maak een bestand genaamd docker-compose.yml in je projectmap en voeg de volgende inhoud toe:
+### Stap 3: Maak een docker-compose.yml bestand
+Maak een bestand genaamd docker-compose.yml in je projectmap en voeg de volgende inhoud toe:
 
 ```
 version: '3.1'
@@ -67,13 +67,13 @@ volumes:
 
 Dit docker-compose-bestand zal een MySQL-container en een WordPress-container opzetten en ze aan elkaar koppelen.
 
-> Stap 4: Start de containers
-> Navigeer in je terminal naar de projectmap waar je docker-compose.yml zich bevindt.
-> Voer het commando docker-compose up -d uit om de containers in de achtergrond te starten.
+### Stap 4: Start de containers
+Navigeer in je terminal naar de projectmap waar je docker-compose.yml zich bevindt.
+Voer het commando docker-compose up -d uit om de containers in de achtergrond te starten.
 
-> Stap 5: Toegang tot WordPress
-> Ga naar je webbrowser en navigeer naar http://localhost:8000 om de WordPress-installatiepagina te openen.
-> Volg de instructies op het scherm om WordPress te configureren.
+### Stap 5: Toegang tot WordPress
+Ga naar je webbrowser en navigeer naar http://localhost:8000 om de WordPress-installatiepagina te openen.
+Volg de instructies op het scherm om WordPress te configureren.
 
 ### Problemen bij het opstarten van WordPress?
 Als je problemen ondervindt tijdens het opstartproces, zijn hier enkele bronnen waar je hulp kunt vinden:
