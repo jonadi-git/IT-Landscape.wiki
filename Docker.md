@@ -4,7 +4,7 @@ Welkom bij de Wiki Docker. Deze documentatie biedt een overzicht van Docker, inc
 ***
 
 
-## Wat is docker?
+## Wat is Docker?
 Docker is een platform dat wordt gebruikt voor het ontwikkelen, implementeren en uitvoeren van applicaties in zogenaamde containers. Containers zijn lichtgewicht, draagbare en zelfstandige uitvoerbare eenheden die de applicatie en alle benodigde afhankelijkheden bevatten.
 
 Het wordt gebruikt om de ontwikkeling en implementatie van applicaties te stroomlijnen door ze te isoleren van de omgeving waarin ze worden uitgevoerd, waardoor ze consistent en betrouwbaar kunnen worden uitgevoerd op verschillende systemen.
@@ -25,7 +25,7 @@ Een docker image is een alleen lezen sjabloon met instructies voor het maken van
 ***
 
 
-## Wat is een Dockerfile?
+## Wat is een dockerfile?
 Een Dockerfile is een tekstbestand dat een set instructies bevat waarmee Docker-images kunnen worden gebouwd. Deze instructies worden in chronologische volgorde uitgevoerd om de configuratie van de image te definiëren. Een Dockerfile kan verschillende acties bevatten, zoals het installeren van software, het kopiëren van bestanden naar de image, het instellen van omgevingsvariabelen en het specificeren van het uitvoerbare commando dat moet worden uitgevoerd wanneer een container wordt gestart op basis van de image.
 ```
 # Gebruik een officiële Node.js-runtime als base image
