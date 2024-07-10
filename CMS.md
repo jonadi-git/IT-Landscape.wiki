@@ -48,43 +48,79 @@ code .
 Maak een bestand genaamd docker-compose.yml in je projectmap in visual studio code en voeg de volgende inhoud toe:
 
 ```
-version: '3.1'
+version: "3.8"
+
 services:
 
+  database:
+    image: mariadb:10.6.4-focal
+    restart: unless-stopped
+    ports:
+      - 3306:3306
+    env_file: .env
+    environment:
+      MYSQL_ROOT_PASSWORD: '${MYSQL_ROOT_PASSWORD}'
+      MYSQL_DATABASE: '${MYSQL_DATABASE}'
+      MYSQL_USER: '${MYSQL_USER}'
+      MYSQL_PASSWORD: '${MYSQL_PASSWORD}'
+    volumes:
+      - db-data:/var/lib/mysql
+    networks:
+      - wordpress-network
+    deploy:
+      resources:
+        limits:
+          memory: 2048m
+
+  phpmyadmin:
+    depends_on:
+      - database
+    image: phpmyadmin/phpmyadmin
+    restart: unless-stopped
+    ports:
+      - 8081:80
+    env_file: .env
+    environment:
+      PMA_HOST: database
+      MYSQL_ROOT_PASSWORD: '${MYSQL_ROOT_PASSWORD}'
+    networks:
+      - wordpress-network
+
   wordpress:
-    image: wordpress
-    restart: always
+    depends_on:
+      - database
+    image: wordpress:6.2.2-apache
+    restart: unless-stopped
     ports:
       - 8080:80
+    env_file: .env
     environment:
-      WORDPRESS_DB_HOST: db
-      WORDPRESS_DB_USER: exampleuser
-      WORDPRESS_DB_PASSWORD: examplepass
-      WORDPRESS_DB_NAME: exampledb
+      WORDPRESS_DB_HOST: database:3306 # use the same name as database service
+      WORDPRESS_DB_NAME: '${MYSQL_DATABASE}'
+      WORDPRESS_DB_USER: '${MYSQL_USER}'
+      WORDPRESS_DB_PASSWORD: '${MYSQL_PASSWORD}'
     volumes:
-      - wordpress:/var/www/html
-
-  db:
-    image: mysql:8.0
-    restart: always
-    environment:
-      MYSQL_DATABASE: exampledb
-      MYSQL_USER: exampleuser
-      MYSQL_PASSWORD: examplepass
-      MYSQL_RANDOM_ROOT_PASSWORD: '1'
-    volumes:
-      - db:/var/lib/mysql
+      - ./wp-content:/var/www/html/wp-content
+    networks:
+      - wordpress-network
 
 volumes:
-  wordpress:
-  db:
+  db-data:
+
+networks:
+  wordpress-network:
+    driver: bridge  
 ```
 
 Dit docker-compose-bestand zal een MySQL-container en een WordPress-container opzetten en ze aan elkaar koppelen.
 
 ### Stap 4: Start de containers
 Navigeer in je terminal naar de projectmap waar je docker-compose.yml zich bevindt.
-Voer het commando docker-compose up -d uit om de containers in de achtergrond te starten.
+Voer het commando uit om de containers in de achtergrond te starten.
+
+```
+docker-compose up
+```
 
 ### Stap 5: Toegang tot WordPress
 Ga naar je webbrowser en navigeer naar http://localhost:8000 om de WordPress-installatiepagina te openen.
