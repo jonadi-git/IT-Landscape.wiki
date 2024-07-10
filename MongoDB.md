@@ -182,3 +182,9 @@ Wanneer je op het mongoDB icoontje klikt in de activiteitenbalk, krijg je je `co
 ![image](https://github.com/jonadi-git/IT-Landscape/assets/115789318/93f0efa0-8581-4927-888c-ba1583627d5c)
 
 
+***
+### Voor hulp bij installatieproblemen kun je terecht bij:
+* Officiële Docker-documentatie op [docs.docker.com](https://docs.docker.com/)
+* Officiële mongodb-documentatie op [mongodb.com](https://www.mongodb.com/docs/)
+* A Step-by-Step Guide volgen op Youtube: [MongoDB in Docker](https://www.youtube.com/watch?v=gFjpv-nZO0U)
+* [MongoDB on Your Local Machine Using Docker: A Step-by-Step Guide](https://www.nileshblog.tech/mongodb-on-your-local-machine-using-docker/?utm_content=cmp-true)
