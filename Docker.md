@@ -257,6 +257,8 @@ docker-compose up -d
 ```
 **Functie**: Start de services in de achtergrond (-d voor "detached" mode).
 
+
+Met deze basiscommando's kun je eenvoudig aan de slag met Docker en containers beheren op je lokale systeem.
 ***
 
 
