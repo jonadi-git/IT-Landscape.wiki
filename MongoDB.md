@@ -1,5 +1,5 @@
 # Wiki MongoDB
-Welkom bij de MongoDB Wiki. Deze documentatie biedt een overzicht van MongoDB, inclusief installatie-instructies, basiscommando's, en belangrijke concepten.
+Welkom bij de documentatie Wiki MongoDB. Hier vind je handleidingen voor installatie, configuratie en gebruik van MongoDB, evenals tips voor probleemoplossing.
 
 ***
 
