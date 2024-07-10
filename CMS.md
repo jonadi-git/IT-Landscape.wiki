@@ -27,10 +27,25 @@ Hier zijn stapsgewijze instructies voor het opstarten van WordPress via Docker:
 Als je Docker nog niet hebt geïnstalleerd, kun je de installatie-instructies vinden op de officiële Docker-website: Docker Installatiehandleiding.
 
 ### Stap 2: Maak een nieuw projectmap
-Maak een nieuwe map op je computer waarin je WordPress-bestanden zullen worden opgeslagen. Bijvoorbeeld: mijn_wordpress_project.
+
+```
+# Maak een directory aan
+mkdir wordpress
+```
+
+```
+# Ga naar de directory die je hebt gemaakt
+cd wordpress
+```
+
+```
+# Open de map in VisualStudioCode
+code .
+```
+
 
 ### Stap 3: Maak een docker-compose.yml bestand
-Maak een bestand genaamd docker-compose.yml in je projectmap en voeg de volgende inhoud toe:
+Maak een bestand genaamd docker-compose.yml in je projectmap in visual studio code en voeg de volgende inhoud toe:
 
 ```
 version: '3.1'
