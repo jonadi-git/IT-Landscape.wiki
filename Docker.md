@@ -69,6 +69,63 @@ Deze Dockerfile definieert de stappen voor het bouwen van een Docker-image voor 
 Samengevat bouwt deze Dockerfile een image op basis van Node.js, installeert het de nodige dependencies, kopieert de applicatiecode naar de image, exposeert de juiste poort en definieert de opdracht om de applicatie uit te voeren wanneer de container wordt gestart.
 
 ***
+## Wat is Docker compose?
+Docker Compose is een tool waarmee je eenvoudig meerdere Docker-containers kunt definiëren, configureren en beheren als één enkele applicatie. Het stelt je in staat om de configuratie van deze containers te definiëren in een enkel YAML-bestand genaamd docker-compose.yml. Met Docker Compose kun je snel en efficiënt complexe omgevingen met meerdere services opzetten, zoals een ontwikkelingsomgeving of een productieomgeving.
+
+Hier is een voorbeeld van een eenvoudig docker-compose.yml-bestand. Dit docker-compose.yml-bestand definieert een omgeving met twee services: een applicatieserver (app) en een MongoDB-database (mongodb).
+```
+version: '3'
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    depends_on:
+      - mongodb
+    networks:
+      - app-network
+
+  mongodb:
+    image: mongo
+    restart: always
+    environment:
+      MONGO_INITDB_DATABASE: it-landscape
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge
+```
+
+
+
+Laten we de belangrijkste onderdelen van dit bestand bekijken:
+
+* `version: '3'`: Dit geeft de versie van Docker Compose aan die wordt gebruikt in het bestand. In dit geval is het versie 3.
+
+* `services`: Dit is een sectie waarin de verschillende services worden gedefinieerd die je wilt opzetten.
+
+* `app`: Dit definieert de applicatieserver-service. Enkele belangrijke aspecten zijn:
+
+* `build`: .: Dit vertelt Docker Compose om de Dockerfile in de huidige directory te gebruiken om de image voor de applicatieserver te bouwen.
+* `ports`: - "3000:3000": Dit koppelt poort 3000 van de host aan poort 3000 van de container, waardoor de applicatie beschikbaar wordt op poort 3000 van de host.
+* `depends_on`: - mongodb: Dit geeft aan dat de applicatieserver-service afhankelijk is van de MongoDB-service. Dit betekent dat de MongoDB-service eerst moet worden gestart voordat de applicatieserver wordt gestart.
+* `networks`: - app-network: Dit voegt de applicatieserver-service toe aan het aangepaste netwerk genaamd "app-network".
+* `mongodb`: Dit definieert de MongoDB-service. Enkele belangrijke aspecten zijn:
+
+* `image: mongo`: Dit geeft aan dat de officiële MongoDB-image moet worden gebruikt voor deze service.
+* `restart`: always: Dit zorgt ervoor dat de MongoDB-container altijd opnieuw wordt gestart als deze stopt.
+* `environment`: MONGO_INITDB_DATABASE: it-landscape: Dit stelt een omgevingsvariabele in die wordt gebruikt om de naam van de initiële database in MongoDB aan te geven.
+* `networks`: - app-network: Dit voegt de MongoDB-service toe aan hetzelfde aangepaste netwerk genaamd "app-network".
+* `networks`: Dit definieert aangepaste netwerken die door de services worden gebruikt om met elkaar te communiceren.
+
+* `app-network`: Dit definieert een aangepast brugnetwerk genaamd "app-network", dat wordt gebruikt door zowel de applicatieserver- als de MongoDB-service
+
+Dit docker-compose.yml-bestand  zorgt ervoor dat een applicatieserver en een MongoDB-database worden opgezet als containers, waarbij ze met elkaar kunnen communiceren via het aangepaste netwerk "app-network". De applicatieserver kan worden bereikt op poort 3000 van de host, terwijl de MongoDB-database intern wordt gebruikt door de applicatieserver-service.
+
+***
+
 
 
 
@@ -137,9 +194,12 @@ sudo usermod -aG docker $USER
 
 **Als er problemen ondervinden volg de stappen op docker officiële documentatie met deze [Link](https://docs.docker.com/desktop/install/linux-install/)**
 
+
+
 ***
 
-### Verwijzing naar bronnen waar je hulp kan vinden als er problemen ondervinden bij het installatieproces.
+### Voor hulp bij installatieproblemen kun je terecht bij:
+
 * Officiële Docker-documentatie
 * SimpliLearn: [How To Install Docker on Windows? A Step-by-Step Guide](https://www.simplilearn.com/tutorials/docker-tutorial/install-docker-on-windows)
 * A Step-by-Step Guide volgen op Youtube voor jouw systeem.
@@ -150,70 +210,22 @@ Als je problemen ondervindt tijdens het installatieproces, raad ik aan om de off
 ***
 
 ## Basiscommando's voor Docker
-Hier is een overzicht van enkele basiscommando's voor Docker, samen met een korte uitleg van hun functie en hoe ze te gebruiken
+Hier is een overzicht van enkele basiscommando's voor Docker, samen met een korte uitleg van hun functie:
 
-### Docker run
-Functie: Dit commando wordt gebruikt om een container te maken en te starten op basis van een specifieke Docker-image.
-Gebruik: Het basisgebruik van docker run is als volgt:
+
+```
+docker --version
+```
+Functie: Dit commando geeft de geïnstalleerde versie van Docker weer. Handig om te controleren of Docker correct is geïnstalleerd en welke versie er draait.
+
+
+
 
 
 ***
 
 
-## Wat is Docker compose?
-Docker Compose is een tool waarmee je eenvoudig meerdere Docker-containers kunt definiëren, configureren en beheren als één enkele applicatie. Het stelt je in staat om de configuratie van deze containers te definiëren in een enkel YAML-bestand genaamd docker-compose.yml. Met Docker Compose kun je snel en efficiënt complexe omgevingen met meerdere services opzetten, zoals een ontwikkelingsomgeving of een productieomgeving.
 
-Hier is een voorbeeld van een eenvoudig docker-compose.yml-bestand. Dit docker-compose.yml-bestand definieert een omgeving met twee services: een applicatieserver (app) en een MongoDB-database (mongodb).
-```
-version: '3'
-services:
-  app:
-    build: .
-    ports:
-      - "3000:3000"
-    depends_on:
-      - mongodb
-    networks:
-      - app-network
-
-  mongodb:
-    image: mongo
-    restart: always
-    environment:
-      MONGO_INITDB_DATABASE: it-landscape
-    networks:
-      - app-network
-
-networks:
-  app-network:
-    driver: bridge
-```
-
-
-
-Laten we de belangrijkste onderdelen van dit bestand bekijken:
-
-* `version: '3'`: Dit geeft de versie van Docker Compose aan die wordt gebruikt in het bestand. In dit geval is het versie 3.
-
-* `services`: Dit is een sectie waarin de verschillende services worden gedefinieerd die je wilt opzetten.
-
-* `app`: Dit definieert de applicatieserver-service. Enkele belangrijke aspecten zijn:
-
-* `build`: .: Dit vertelt Docker Compose om de Dockerfile in de huidige directory te gebruiken om de image voor de applicatieserver te bouwen.
-* `ports`: - "3000:3000": Dit koppelt poort 3000 van de host aan poort 3000 van de container, waardoor de applicatie beschikbaar wordt op poort 3000 van de host.
-* `depends_on`: - mongodb: Dit geeft aan dat de applicatieserver-service afhankelijk is van de MongoDB-service. Dit betekent dat de MongoDB-service eerst moet worden gestart voordat de applicatieserver wordt gestart.
-* `networks`: - app-network: Dit voegt de applicatieserver-service toe aan het aangepaste netwerk genaamd "app-network".
-* `mongodb`: Dit definieert de MongoDB-service. Enkele belangrijke aspecten zijn:
-
-* `image: mongo`: Dit geeft aan dat de officiële MongoDB-image moet worden gebruikt voor deze service.
-* `restart`: always: Dit zorgt ervoor dat de MongoDB-container altijd opnieuw wordt gestart als deze stopt.
-* `environment`: MONGO_INITDB_DATABASE: it-landscape: Dit stelt een omgevingsvariabele in die wordt gebruikt om de naam van de initiële database in MongoDB aan te geven.
-* `networks`: - app-network: Dit voegt de MongoDB-service toe aan hetzelfde aangepaste netwerk genaamd "app-network".
-* `networks`: Dit definieert aangepaste netwerken die door de services worden gebruikt om met elkaar te communiceren.
-
-* `app-network`: Dit definieert een aangepast brugnetwerk genaamd "app-network", dat wordt gebruikt door zowel de applicatieserver- als de MongoDB-service
-
-Dit docker-compose.yml-bestand  zorgt ervoor dat een applicatieserver en een MongoDB-database worden opgezet als containers, waarbij ze met elkaar kunnen communiceren via het aangepaste netwerk "app-network". De applicatieserver kan worden bereikt op poort 3000 van de host, terwijl de MongoDB-database intern wordt gebruikt door de applicatieserver-service.
 
 
 
