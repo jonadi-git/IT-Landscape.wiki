@@ -142,25 +142,36 @@ Volg de instructies op het scherm om WordPress te configureren.
 ## CV-pagina aanmaken in wordpress
 ### Stap 1: Een Nieuwe Pagina Aanmaken
 Ga naar Pagina’s: In het `dashboardmenu`, klik op `Pagina’s `en vervolgens op `Nieuwe pagina`.
+
 Titel: Geef je pagina een titel zoals `CV` of `Curriculum Vitae`.
 
 ### Stap 2: Inhoud Toevoegen
 `Profiel`: Korte samenvatting van je professionele doelstellingen.
+
 `Persoonlijke Informatie`: Naam, adres, contactgegevens.
+
 Werkervaring: Bedrijfsnaam, functietitel, duur, en verantwoordelijkheden.
+
 `Opleiding`: Diploma’s, instellingen, en studiejaren.
+
 `Vaardigheden`: Technische en soft skills.
+
 `Certificaten`: Relevante certificeringen en licenties.
+
 `Projecten`: Belangrijke projecten met beschrijvingen.
+
 `Referenties`: Contactinformatie van referenties (optioneel).
 
 ### Stap 3: Opmaak en Stijl
 `Tekst opmaken`: Maak gebruik van kopteksten, alinea’s en opsommingstekens om je tekst te structureren.
+
 `Afbeeldingen`: Voeg professionele foto's of logo’s van bedrijven toe waar je hebt gewerkt.
+
 `Links`: Voeg links toe naar je LinkedIn-profiel, online portfolio, of andere relevante websites.
 
 ### Stap 4: Plugins en Thema’s
 `Resumé-Plugins`: Overweeg plugins zoals "WP Resume" of "Resume Builder" voor extra functionaliteit en een professionele uitstraling.
+
 `Thema’s`: Kies een thema dat goed past bij een professionele CV. Er zijn veel gratis en betaalde thema’s beschikbaar die speciaal zijn ontworpen voor persoonlijke websites en CV’s.
 
 ### Stap 5: Publiceren
