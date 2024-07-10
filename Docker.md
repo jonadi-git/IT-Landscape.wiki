@@ -223,13 +223,13 @@ docker --version
 docker pull [image-name]
 
 ```
-**Functie**: Dit commando downloadt een Docker image van een Docker registry (meestal Docker Hub). Bijvoorbeeld:
+**Functie**: Dit commando downloadt een Docker image van een Docker registry.
 
 ```
 docker images
 
 ```
-**Functie**: Dit commando downloadt een Docker image van een Docker registry (meestal Docker Hub)
+**Functie**: Dit commando geeft een lijst van alle Docker images die lokaal op je systeem zijn opgeslagen. Je ziet de repository, tag, image ID, en grootte van elke image.
 
 ```
 docker run [options] [image-name]
@@ -243,19 +243,19 @@ Bijvoorbeeld: `docker run -it ubuntu`. Dit commando start een interactieve termi
 docker ps
 
 ```
-**Functie**: Dit commando toont een lijst van alle draaiende containers
+**Functie**: Dit commando toont een lijst van alle draaiende containers.
 
 ```
 docker-compose up
 
 ```
-**Functie**: Start en koppelt de services die zijn gedefinieerd in een docker-compose.yml bestand
+**Functie**: Start en koppelt de services die zijn gedefinieerd in een docker-compose.yml bestand.
 
 ```
 docker-compose up -d
 
 ```
-**Functie**: Start de services in de achtergrond (-d voor "detached" mode)
+**Functie**: Start de services in de achtergrond (-d voor "detached" mode).
 
 ***
 
