@@ -114,6 +114,18 @@ networks:
 
 Dit docker-compose-bestand zal een MySQL-container en een WordPress-container opzetten en ze aan elkaar koppelen.
 
+### Stap 4: Maak een .env bestand aan
+Maak een bestand genaamd .env in je projectmap in visual studio code en voeg de volgende inhoud toe:
+
+```
+MYSQL_DATABASE=wordpress
+MYSQL_USER=wp_user
+MYSQL_PASSWORD=wp_password
+MYSQL_ROOT_PASSWORD=root_password
+```
+
+
+
 ### Stap 4: Start de containers
 Navigeer in je terminal naar de projectmap waar je docker-compose.yml zich bevindt.
 Voer het commando uit om de containers in de achtergrond te starten.
