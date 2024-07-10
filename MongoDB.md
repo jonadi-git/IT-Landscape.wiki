@@ -183,7 +183,7 @@ Wanneer je op het mongoDB icoontje klikt in de activiteitenbalk, krijg je je `co
 
 
 ***
-### Voor hulp bij installatieproblemen kun je terecht bij:
+### Voor hulp bij problemen kun je terecht bij:
 * Officiële Docker-documentatie op [docs.docker.com](https://docs.docker.com/)
 * Officiële mongodb-documentatie op [mongodb.com](https://www.mongodb.com/docs/)
 * A Step-by-Step Guide volgen op Youtube: [MongoDB in Docker](https://www.youtube.com/watch?v=gFjpv-nZO0U)
