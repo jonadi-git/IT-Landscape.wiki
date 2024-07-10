@@ -215,12 +215,47 @@ Hier is een overzicht van enkele basiscommando's voor Docker, samen met een kort
 
 ```
 docker --version
+
 ```
-Functie: Dit commando geeft de geïnstalleerde versie van Docker weer. Handig om te controleren of Docker correct is geïnstalleerd en welke versie er draait.
+**Functie**: Dit commando geeft de geïnstalleerde versie van Docker weer. Handig om te controleren of Docker correct is geïnstalleerd en welke versie er draait.
+
+```
+docker pull [image-name]
+
+```
+**Functie**: Dit commando downloadt een Docker image van een Docker registry (meestal Docker Hub). Bijvoorbeeld:
+
+```
+docker images
+
+```
+**Functie**: Dit commando downloadt een Docker image van een Docker registry (meestal Docker Hub)
+
+```
+docker run [options] [image-name]
+
+```
+**Functie**: Dit commando start een nieuwe container met de gespecificeerde image. 
+Bijvoorbeeld: `docker run -it ubuntu`. Dit commando start een interactieve terminal (-it) met de Ubuntu image.
 
 
+```
+docker ps
 
+```
+**Functie**: Dit commando toont een lijst van alle draaiende containers
 
+```
+docker-compose up
+
+```
+**Functie**: Start en koppelt de services die zijn gedefinieerd in een docker-compose.yml bestand
+
+```
+docker-compose up -d
+
+```
+**Functie**: Start de services in de achtergrond (-d voor "detached" mode)
 
 ***
 
