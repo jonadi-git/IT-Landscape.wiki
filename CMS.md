@@ -45,7 +45,7 @@ code .
 
 
 ### Stap 3: Maak een docker-compose.yml bestand
-Maak een bestand genaamd docker-compose.yml in je projectmap in visual studio code en voeg de volgende inhoud toe:
+Maak een bestand genaamd `docker-compose.yml` in je projectmap in visual studio code en voeg de volgende inhoud toe:
 
 ```
 version: "3.8"
@@ -115,7 +115,7 @@ networks:
 Dit docker-compose-bestand zal een MySQL-container en een WordPress-container opzetten en ze aan elkaar koppelen.
 
 ### Stap 4: Maak een .env bestand aan
-Maak een bestand genaamd .env in je projectmap in visual studio code en voeg de volgende inhoud toe:
+Maak een bestand genaamd `.env` in je projectmap in visual studio code en voeg de volgende inhoud toe:
 
 ```
 MYSQL_DATABASE=wordpress
@@ -126,9 +126,9 @@ MYSQL_ROOT_PASSWORD=root_password
 
 
 
-### Stap 4: Start de containers
-Navigeer in je terminal naar de projectmap waar je docker-compose.yml zich bevindt.
-Voer het commando uit om de containers in de achtergrond te starten.
+### Stap 5: Start de containers
+Navigeer in je terminal naar de projectmap `wordpress`.
+Voer het commando uit om de containers op te starten.
 
 ```
 docker-compose up
