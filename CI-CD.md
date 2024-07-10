@@ -47,7 +47,7 @@ Populaire tools voor CD zijn:
 
 ***
 
-Hoe CI/CD integreren in je Project?
+### Hoe CI/CD integreren in je Project?
 
 1. Repository Configuratie: Zorg ervoor dat je repository goed is ingesteld met de juiste branches en permissies.
 2. CI/CD Configuratie: Stel je CI/CD tools in. Voeg een configuratiebestand toe (bijv. .travis.yml voor Travis CI, Jenkinsfile voor Jenkins).
@@ -73,3 +73,5 @@ deploy:
   on:
     repo: your-github-username/your-repository
 ```
+
+***
