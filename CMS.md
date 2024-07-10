@@ -75,6 +75,9 @@ Voer het commando docker-compose up -d uit om de containers in de achtergrond te
 Ga naar je webbrowser en navigeer naar http://localhost:8000 om de WordPress-installatiepagina te openen.
 Volg de instructies op het scherm om WordPress te configureren.
 
+***
+
+
 ### Problemen bij het opstarten van WordPress?
 Als je problemen ondervindt tijdens het opstartproces, zijn hier enkele bronnen waar je hulp kunt vinden:
 
