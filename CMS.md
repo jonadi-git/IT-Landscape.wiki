@@ -138,6 +138,24 @@ docker-compose up
 Ga naar je webbrowser en navigeer naar http://localhost:8000 om de WordPress-installatiepagina te openen.
 Volg de instructies op het scherm om WordPress te configureren.
 
+### Opzetten van WordPress in de browser
+
+### Stap 7: WordPress configureren
+Volg de WordPress-installatiewizard en configureer de basisinstellingen zoals taal, basisgegevens.
+![taal](https://github.com/jonadi-git/IT-Landscape/blob/main/foto-6.png)
+
+### Stap 8: WordPress configureren
+Vul de benodigde informatie in en druk daarna op `Install WordPress`.
+![inloggegevens](https://github.com/jonadi-git/IT-Landscape/blob/main/foto-7.png)
+
+### Stap 9: WordPress configureren
+Log je nu in op WordPress met de informatie die jij hebt ingevuld in `Stap 7` .
+![inloggegevens](https://github.com/jonadi-git/IT-Landscape/blob/main/foto-8.png)
+
+### Setup WordPress
+
+![setup wordpress](https://github.com/jonadi-git/IT-Landscape/blob/main/foto-9.png)
+
 ***
 ## CV-pagina aanmaken in wordpress
 ### Stap 1: Een Nieuwe Pagina Aanmaken
