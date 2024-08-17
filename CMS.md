@@ -141,7 +141,7 @@ Volg de instructies op het scherm om WordPress te configureren.
 ***
 ## CV-pagina aanmaken in wordpress
 ### Stap 1: Een Nieuwe Pagina Aanmaken
-`Ga naar Pagina’s`: In het `dashboardmenu`, klik op `Pagina’s `en vervolgens op `Nieuwe pagina`.
+`Ga naar Pagina’s`: In het `dashboardmenu`, klik op `Pagina’s `en vervolgens op `Nieuwe pagina toevoegen`.
 ![nieuwe pagina ](https://github.com/jonadi-git/IT-Landscape/blob/main/foto-4.png)
 
 `Titel`: Geef je pagina een titel zoals `CV` of `Curriculum Vitae`.
