@@ -152,7 +152,7 @@ Vul de benodigde informatie in en druk daarna op `Install WordPress`.
 Log je nu in op WordPress met de informatie die jij hebt ingevuld in `Stap 7` .
 ![inloggegevens](https://github.com/jonadi-git/IT-Landscape/blob/main/foto-8.png)
 
-### WordPress verkennen
+### Stap 10: WordPress verkennen
 Het dashboard is de beheerinterface van WordPress waar je je site kunt aanpassen, thema's en plugins kunt installeren, en nieuwe content kunt toevoegen. Het biedt een overzicht van je site en handige snelkoppelingen naar belangrijke instellingen.
 
 ![setup wordpress](https://github.com/jonadi-git/IT-Landscape/blob/main/foto-9.png)
