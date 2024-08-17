@@ -218,6 +218,7 @@ docker --version
 
 ```
 **Functie**: Dit commando geeft de geïnstalleerde versie van Docker weer. Handig om te controleren of Docker correct is geïnstalleerd en welke versie er draait.
+![docker version](https://github.com/jonadi-git/IT-Landscape/blob/main/docker%20version%20commando.png)
 
 ```
 docker pull [image-name]
@@ -256,6 +257,7 @@ docker-compose up -d
 
 ```
 **Functie**: Start de services in de achtergrond (-d voor "detached" mode).
+![docker compose up -d](https://github.com/jonadi-git/IT-Landscape/blob/main/docker-compose%20up%20-d%20commando.png)
 
 
 Met deze basiscommando's kun je eenvoudig aan de slag met Docker en containers beheren op je lokale systeem.
