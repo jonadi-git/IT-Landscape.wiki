@@ -13,8 +13,7 @@ Belangrijkste Kenmerken:
 * Rijke query taal: Ondersteunt krachtige query's en aggregaties.
 
 ***
-## Wat is MongoDB?
-Externe Beheersoftware voor MongoDB
+## Externe Beheersoftware voor MongoDB
 
 Naast het gebruik van command-line tools zoals `mongo` en `mongosh`, biedt MongoDB ook verschillende externe beheerssoftware voor het beheren van databases:
 * `MongoDB Compass`: Dit is de officiële grafische gebruikersinterface (GUI) van MongoDB. Compass stelt gebruikers in staat om databases te verkennen, query's te maken, schema's te analyseren en prestaties te monitoren. Het biedt een gebruiksvriendelijke omgeving voor zowel ontwikkelaars als databasebeheerders.
@@ -22,6 +21,31 @@ Naast het gebruik van command-line tools zoals `mongo` en `mongosh`, biedt Mongo
 * `Robo 3T (voorheen Robomongo)`: Een lichtgewicht, gratis MongoDB GUI dat een shell-ervaring biedt met ondersteuning voor query's, documentweergave en bewerking. Het is populair bij ontwikkelaars vanwege de eenvoudige interface en gebruiksgemak.
 
 * `Studio 3T`: Dit is een meer geavanceerde tool met uitgebreide functies voor het beheren van MongoDB-databases, inclusief visuele querybouwers, schema-exploratie en geautomatiseerde taken. Het is gericht op professionele gebruikers die geavanceerde databasebeheerfunctionaliteit nodig hebben.
+***
+## Backup van MongoDB Databases
+Een belangrijk aspect van databasebeheer is het maken van regelmatige backups om gegevensverlies te voorkomen. MongoDB biedt verschillende opties voor het maken van backups:
+
+* `Mongodump en Mongorestore`: `mongodump `is een command-line tool die een dump van je database maakt in BSON-formaat. Deze dump kan later worden hersteld met behulp van `mongorestore`. Dit is handig voor regelmatige backups of het migreren van databases naar een andere server.
+
+
+```
+mongodump --db jouw_database --out /pad/naar/backup
+
+```
+Om een backup te herstellen:
+
+```
+mongorestore /pad/naar/backup/jouw_database
+
+```
+
+* `Automatische Backups in de Cloud`: Als je MongoDB Atlas gebruikt, de cloud-database service van MongoDB, kun je automatische backups instellen via de Atlas UI. Dit maakt het beheer van backups eenvoudig en betrouwbaar, met de mogelijkheid om naar specifieke punten in de tijd terug te keren.
+
+* `Snapshot Backups:`: Voor on-premise of self-hosted MongoDB-implementaties kunnen snapshots van de gehele database worden gemaakt op bestandssysteemniveau. Dit vereist echter dat je de database in een consistente staat brengt (door bijvoorbeeld het inloggen te pauzeren) voordat je de snapshot maakt.
+
+* `Replica Sets`: Door gebruik te maken van replica sets, kun je ervoor zorgen dat er altijd een up-to-date kopie van je database is op een andere server. Dit biedt een vorm van gegevensredundantie en verhoogt de beschikbaarheid.
+
+Door deze aanpakken te combineren, kunnen gebruikers ervoor zorgen dat hun MongoDB-databases veilig en betrouwbaar worden beheerd, zelfs in de meest veeleisende omgevingen.
 
 ***
 ## Hoe via Docker Compose een MongoDB databank opzetten?
