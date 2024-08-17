@@ -177,6 +177,7 @@ Werkervaring: Bedrijfsnaam, functietitel, duur, en verantwoordelijkheden.
 ### Stap 5: Publiceren
 `Publiceren`: Als je tevreden bent, klik op de `Opslaan`knop om je CV-pagina live te zetten.
 ![cv publiceren](foto-1.png)
+![cv publiceren](https://github.com/jonadi-git/IT-Landscape/blob/main/foto-1.png)
 
 
 ***
