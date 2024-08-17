@@ -172,12 +172,20 @@ Werkervaring: Bedrijfsnaam, functietitel, duur, en verantwoordelijkheden.
 ### Stap 4: Plugins en Thema’s
 `Resumé-Plugins`: Overweeg plugins zoals "WP Resume" of "Resume Builder" voor extra functionaliteit en een professionele uitstraling.
 
-`Thema’s`: Kies een thema dat goed past bij een professionele CV. Er zijn veel gratis en betaalde thema’s beschikbaar die speciaal zijn ontworpen voor persoonlijke websites en CV’s.
+`Thema’s`: Kies een thema dat goed past bij een professionele CV. Er zijn veel gratis en betaalde thema’s beschikbaar die speciaal zijn ontworpen voor persoonlijke websites en CV’s. Je kan ook naar thema's zoeken rechts in het zoekbalk.
+`Ga naar thema’s`: In het `dashboardmenu`, klik op `Weergave` en vervolgens op `Thema's`.
+
+![thema's](https://github.com/jonadi-git/IT-Landscape/blob/main/foto-3.png)
 
 ### Stap 5: Publiceren
-`Publiceren`: Als je tevreden bent, klik op de `Opslaan`knop om je CV-pagina live te zetten.
-![cv publiceren](foto-1.png)
+`Publiceren`: Als je tevreden bent, klik op de `Opslaan`knop rechts bovenaan om je CV-pagina live te zetten.
+
+
 ![cv publiceren](https://github.com/jonadi-git/IT-Landscape/blob/main/foto-1.png)
+
+### Eindresultaat
+`Pagina`: Ga naar `http://localhost:8000/` om je pagina te bekijken.
+![eindresultaat](https://github.com/jonadi-git/IT-Landscape/blob/main/foto-2.png)
 
 
 ***
