@@ -4,13 +4,24 @@ Welkom bij de documentatie Wiki MongoDB. Hier vind je handleidingen voor install
 ***
 
 ## Wat is MongoDB?
-MongoDB is een NoSQL-database die bekend staat om zijn flexibiliteit en schaalbaarheid. In plaats van traditionele tabel-gebaseerde relationele database structuur, gebruikt MongoDB JSON-achtige documenten met dynamische schema's.
+MongoDB is een toonaangevende NoSQL-database die bekend staat om zijn flexibiliteit, schaalbaarheid en vermogen om te werken met ongestructureerde gegevens. In plaats van de traditionele tabel-gebaseerde structuur van relationele databases, maakt MongoDB gebruik van JSON-achtige BSON-documenten (Binary JSON) met dynamische schema's. Dit biedt ontwikkelaars de vrijheid om gegevens op te slaan zonder vooraf een schema te definiëren, wat bijzonder nuttig is voor toepassingen waar gegevensstructuren kunnen veranderen of evolueren.
 
 Belangrijkste Kenmerken:
 * Schema-loos: Flexibele documenten die gemakkelijk kunnen worden aangepast.
 * Horizontale schaalbaarheid: Ondersteunt sharding voor schaalverdeling.
 * Hoge prestaties: Snelle lees- en schrijfprestaties.
 * Rijke query taal: Ondersteunt krachtige query's en aggregaties.
+
+***
+## Wat is MongoDB?
+Externe Beheersoftware voor MongoDB
+
+Naast het gebruik van command-line tools zoals `mongo` en `mongosh`, biedt MongoDB ook verschillende externe beheerssoftware voor het beheren van databases:
+* `MongoDB Compass`: Dit is de officiële grafische gebruikersinterface (GUI) van MongoDB. Compass stelt gebruikers in staat om databases te verkennen, query's te maken, schema's te analyseren en prestaties te monitoren. Het biedt een gebruiksvriendelijke omgeving voor zowel ontwikkelaars als databasebeheerders.
+
+* `Robo 3T (voorheen Robomongo)`: Een lichtgewicht, gratis MongoDB GUI dat een shell-ervaring biedt met ondersteuning voor query's, documentweergave en bewerking. Het is populair bij ontwikkelaars vanwege de eenvoudige interface en gebruiksgemak.
+
+* `Studio 3T`: Dit is een meer geavanceerde tool met uitgebreide functies voor het beheren van MongoDB-databases, inclusief visuele querybouwers, schema-exploratie en geautomatiseerde taken. Het is gericht op professionele gebruikers die geavanceerde databasebeheerfunctionaliteit nodig hebben.
 
 ***
 ## Hoe via Docker Compose een MongoDB databank opzetten?
