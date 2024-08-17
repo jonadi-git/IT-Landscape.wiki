@@ -218,6 +218,7 @@ docker --version
 
 ```
 **Functie**: Dit commando geeft de geïnstalleerde versie van Docker weer. Handig om te controleren of Docker correct is geïnstalleerd en welke versie er draait.
+
 ![docker version](https://github.com/jonadi-git/IT-Landscape/blob/main/docker%20version%20commando.png)
 
 ```
