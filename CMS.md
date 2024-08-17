@@ -92,7 +92,7 @@ services:
     image: wordpress:6.2.2-apache
     restart: unless-stopped
     ports:
-      - 8080:80
+      - 8000:80
     env_file: .env
     environment:
       WORDPRESS_DB_HOST: database:3306 # use the same name as database service
@@ -142,8 +142,10 @@ Volg de instructies op het scherm om WordPress te configureren.
 ## CV-pagina aanmaken in wordpress
 ### Stap 1: Een Nieuwe Pagina Aanmaken
 `Ga naar Pagina’s`: In het `dashboardmenu`, klik op `Pagina’s `en vervolgens op `Nieuwe pagina`.
+![nieuwe pagina ](https://github.com/jonadi-git/IT-Landscape/blob/main/foto-4.png)
 
 `Titel`: Geef je pagina een titel zoals `CV` of `Curriculum Vitae`.
+![cv pagina](https://github.com/jonadi-git/IT-Landscape/blob/main/foto-5.png)
 
 ### Stap 2: Inhoud Toevoegen
 `Profiel`: Korte samenvatting van je professionele doelstellingen.
