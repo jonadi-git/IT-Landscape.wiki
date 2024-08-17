@@ -175,7 +175,8 @@ Werkervaring: Bedrijfsnaam, functietitel, duur, en verantwoordelijkheden.
 `Thema’s`: Kies een thema dat goed past bij een professionele CV. Er zijn veel gratis en betaalde thema’s beschikbaar die speciaal zijn ontworpen voor persoonlijke websites en CV’s.
 
 ### Stap 5: Publiceren
-`Publiceren`: Als je tevreden bent, klik op de `Publiceren `knop om je CV-pagina live te zetten.
+`Publiceren`: Als je tevreden bent, klik op de `Opslaan`knop om je CV-pagina live te zetten.
+![cv publiceren](foto-1.png)
 
 
 ***
