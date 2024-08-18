@@ -47,6 +47,37 @@ Populaire tools voor CD zijn:
 
 ***
 
+## Hoe Docker image creëren?
+
+### Vereisten
+
+1. Je hebt de nieuwste versie van Docker Desktop geïnstalleerd.
+2. Je hebt een Git-client geïnstalleerd.
+3. Je hebt een IDE of een teksteditor om bestanden te bewerken. Docker raadt aan om Visual Studio Code te gebruiken.
+
+
+```
+language: python
+
+python:
+  - "3.8"
+
+install:
+  - pip install -r requirements.txt
+
+script:
+  - pytest
+
+deploy:
+  provider: heroku
+  api_key: $HEROKU_API_KEY
+  app: your-heroku-app-name
+  on:
+    repo: your-github-username/your-repository
+```
+
+***
+
 ## Hoe CI/CD integreren in je Project?
 
 1. Repository Configuratie: Zorg ervoor dat je repository goed is ingesteld met de juiste branches en permissies.
@@ -75,3 +106,4 @@ deploy:
 ```
 
 ***
+
