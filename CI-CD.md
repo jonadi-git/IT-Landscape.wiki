@@ -198,6 +198,108 @@ Zorg ervoor dat je een Docker-afbeelding hebt gebouwd en dat je deze lokaal kunt
 ### Stap 3: Configureer je Docker CLI
 Voordat je je afbeelding naar de GitHub Package Registry kunt pushen, moet je je Docker CLI configureren om je te authenticeren bij GitHub.
 
+### Stap 1: Open VSCode
+
+Open een teksteditor zoasl Visual Studio Code.
+Open een Folder om je projectmap te openen. Dit is de map die je Dockerfile en eventuele andere bestanden bevat.
+
+### Stap 2: Maak een .github Map aan
+Klik met de rechtermuisknop op de rootmap van je project en kies `New Folder`.
+Noem deze nieuwe map `.github`.
+
+### Stap 3: Maak een workflows Map aan
+Klik met de rechtermuisknop op de `.github` map en kies `New Folder`.
+Noem deze map `workflows`.
+
+### Stap 4: Maak een Workflow YAML-bestand aan
+Klik met de rechtermuisknop op de `workflows` map en kies `New File`.
+Noem het bestand bijvoorbeeld `publish-image.yaml`.
+
+**Resultaat**
+![bestanden](https://github.com/jonadi-git/IT-Landscape/blob/main/bestanden.png)
+
+### Stap 5: Voeg de Workflow Configuratie toe
+Open het `publish-image.yaml` bestand en voeg de volgende YAML-configuratie toe. Het moet er zo uitzien.
+
+![voorbeeld yaml config](https://github.com/jonadi-git/IT-Landscape/blob/main/publish%20yml%20config.png)
+
+Je eigen YAML-configuratie kan je vinden in Github Actions daarna op `Configure` en vervolgens kopier je de code.
+![publish yml config](https://github.com/jonadi-git/IT-Landscape/blob/main/actions.png)
+
+**Voorbeeld hoe je `Configure `code eruit moet zien**
+```
+#
+name: Create and publish a Docker image
+
+# Configures this workflow to run every time a change is pushed to the branch called `release`.
+on:
+  push:
+    branches: ['release']
+
+# Defines two custom environment variables for the workflow. These are used for the Container registry domain, and a name for the Docker image that this workflow builds.
+env:
+  REGISTRY: ghcr.io
+  IMAGE_NAME: ${{ github.repository }}
+
+# There is a single job in this workflow. It's configured to run on the latest available version of Ubuntu.
+jobs:
+  build-and-push-image:
+    runs-on: ubuntu-latest
+    # Sets the permissions granted to the `GITHUB_TOKEN` for the actions in this job.
+    permissions:
+      contents: read
+      packages: write
+      attestations: write
+      id-token: write
+      # 
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      # Uses the `docker/login-action` action to log in to the Container registry registry using the account and password that will publish the packages. Once published, the packages are scoped to the account defined here.
+      - name: Log in to the Container registry
+        uses: docker/login-action@65b78e6e13532edd9afa3aa52ac7964289d1a9c1
+        with:
+          registry: ${{ env.REGISTRY }}
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      # This step uses [docker/metadata-action](https://github.com/docker/metadata-action#about) to extract tags and labels that will be applied to the specified image. The `id` "meta" allows the output of this step to be referenced in a subsequent step. The `images` value provides the base name for the tags and labels.
+      - name: Extract metadata (tags, labels) for Docker
+        id: meta
+        uses: docker/metadata-action@9ec57ed1fcdbf14dcef7dfbe97b2010124a938b7
+        with:
+          images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
+      # This step uses the `docker/build-push-action` action to build the image, based on your repository's `Dockerfile`. If the build succeeds, it pushes the image to GitHub Packages.
+      # It uses the `context` parameter to define the build's context as the set of files located in the specified path. For more information, see "[Usage](https://github.com/docker/build-push-action#usage)" in the README of the `docker/build-push-action` repository.
+      # It uses the `tags` and `labels` parameters to tag and label the image with the output from the "meta" step.
+      - name: Build and push Docker image
+        id: push
+        uses: docker/build-push-action@f2a1d5e99d037542a71f64918e516c093c6f3fc4
+        with:
+          context: .
+          push: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+      
+      # This step generates an artifact attestation for the image, which is an unforgeable statement about where and how it was built. It increases supply chain security for people who consume the image. For more information, see "[AUTOTITLE](/actions/security-guides/using-artifact-attestations-to-establish-provenance-for-builds)." 
+      - name: Generate artifact attestation
+        uses: actions/attest-build-provenance@v1
+        with:
+          subject-name: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME}}
+          subject-digest: ${{ steps.push.outputs.digest }}
+          push-to-registry: true
+      
+
+```
+
+### Stap 6: Commit en Push je Wijzigingen
+
+![git commit publish](https://github.com/jonadi-git/IT-Landscape/blob/main/git%20commit%20publish.png)
+
+1. Open de Source Control in het linker zijbalk in VSCode.
+2. Je zou de nieuwe .github/workflows en publish-image.yml bestanden moeten zien als ongecommit.
+3. Voer een commit uit met een bericht zoals “Add automated Docker image build and push workflow”
+4. Klik op de knop om je wijzigingen naar GitHub te pushen.
+
 ***
 
 ## Hoe CI/CD integreren in je Project?
