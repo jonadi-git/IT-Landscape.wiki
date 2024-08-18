@@ -244,6 +244,8 @@ docker run [options] [image-name]
 **Functie**: Dit commando start een nieuwe container met de gespecificeerde image. 
 Bijvoorbeeld: `docker run -it ubuntu`. Dit commando start een interactieve terminal (-it) met de Ubuntu image.
 
+![docker run](https://github.com/jonadi-git/IT-Landscape/blob/main/docker%20run.png)
+
 
 ```
 docker ps
