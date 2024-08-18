@@ -227,11 +227,15 @@ docker pull [image-name]
 ```
 **Functie**: Dit commando downloadt een Docker image van een Docker registry.
 
+![docker pull image](https://github.com/jonadi-git/IT-Landscape/blob/main/docker%20pull%20image.png)
+
 ```
 docker images
 
 ```
 **Functie**: Dit commando geeft een lijst van alle Docker images die lokaal op je systeem zijn opgeslagen. Je ziet de repository, tag, image ID, en grootte van elke image.
+
+![docker images](https://github.com/jonadi-git/IT-Landscape/blob/main/docker%20images.png)
 
 ```
 docker run [options] [image-name]
@@ -247,11 +251,15 @@ docker ps
 ```
 **Functie**: Dit commando toont een lijst van alle draaiende containers.
 
+![docker ps](https://github.com/jonadi-git/IT-Landscape/blob/main/docker%20ps.png)
+
 ```
 docker-compose up
 
 ```
 **Functie**: Start en koppelt de services die zijn gedefinieerd in een docker-compose.yml bestand.
+
+![docker compose up](https://github.com/jonadi-git/IT-Landscape/blob/main/docker-compose%20up.png)
 
 ```
 docker-compose down
