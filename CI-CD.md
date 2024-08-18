@@ -55,6 +55,64 @@ Populaire tools voor CD zijn:
 2. Je hebt een Git-client geïnstalleerd.
 3. Je hebt een IDE of een teksteditor om bestanden te bewerken. Docker raadt aan om Visual Studio Code te gebruiken.
 
+### Stap 1: Teksteditor
+Open een een teksteditor om bestanden te bewerken en kloon de repository getting-started-app met behulp van het volgende commando:
+
+```
+git clone https://github.com/docker/getting-started-app.git
+
+```
+Bekijk de inhoud van de gekloonde repository. Je zou de volgende bestanden en subdirectory's moeten zien.
+
+### Stap 2: Dockerfile bestand aanmaken
+Om de afbeelding te bouwen, moet je een Dockerfile gebruiken. Een Dockerfile is eenvoudigweg een tekstbestand zonder extensie dat een script met instructies bevat. Docker gebruikt dit script om een containerafbeelding te bouwen. In de `getting-started-app` directory, maak je een bestand aan met de naam `Dockerfile`. Je kunt de volgende commando's gebruiken om een Dockerfile te maken, afhankelijk van je besturingssysteem.
+
+
+### Stap 3: Inhoud Dockerfile
+
+Voeg de volgende inhoud toe aan de Dockerfile met deze commando:
+
+```
+# syntax=docker/dockerfile:1
+
+FROM node:18-alpine
+WORKDIR /app
+COPY . .
+RUN yarn install --production
+CMD ["node", "src/index.js"]
+EXPOSE 3000
+
+```
+### Stap 4: Image opbouwen 
+
+Bouw de afbeelding met de volgende commando's:
+
+Zorg er in de terminal voor dat je je in de getting-started-app directory bevindt. Vervang /path/to/getting-started-app door het pad naar je getting-started-app directory.
+
+```
+docker build -t getting-started .
+
+```
+**Uitleg:** Het `docker build` commando gebruikt de Dockerfile om een nieuwe afbeelding te bouwen. Je hebt misschien gemerkt dat Docker veel "lagen" heeft gedownload. Dit komt omdat je de builder hebt geïnstrueerd dat je wilde beginnen met de `node:18-alpine` afbeelding. Maar omdat je die afbeelding niet op je machine had, moest Docker de afbeelding downloaden.
+
+Nadat Docker de afbeelding had gedownload, hebben de instructies in de Dockerfile je applicatie gekopieerd en `yarn` gebruikt om de afhankelijkheden van je applicatie te installeren. De `CMD` directive specificeert het standaardcommando dat moet worden uitgevoerd wanneer een container wordt gestart vanuit deze afbeelding.
+
+Ten slotte markeert de `-t` vlag je afbeelding. Dit kun je zien als een mens-leesbare naam voor de uiteindelijke afbeelding. Aangezien je de afbeelding getting-started hebt genoemd, kun je naar die afbeelding verwijzen wanneer je een container start.
+
+De `.` aan het einde van het `docker build` commando geeft Docker aan dat het in de huidige directory naar de `Dockerfile` moet zoeken.
+
+### Stap 5: Image pstarten
+Nu je een image hebt, kun je de applicatie in een container uitvoeren met het `docker run` commando:
+
+```
+docker run -dp 127.0.0.1:3000:3000 getting-started
+```
+
+**Uitleg:** Het `docker run` commando wordt gebruikt om een nieuwe container te starten op basis van een specifieke afbeelding. De `-d` flag (afkorting van `--detach`) voert de container op de achtergrond uit. Dit betekent dat Docker je container start en je terugbrengt naar de terminalprompt. Je kunt verifiëren dat een container draait door deze te bekijken in het Docker Dashboard onder "Containers", of door `docker ps` in de terminal uit te voeren.
+
+De `-p` flag (afkorting van `--publish`) maakt een poortkoppeling tussen de host en de container. De `-p` flag neemt een stringwaarde in het formaat `HOST:CONTAINER`, waarbij `HOST` het adres op de host is en `CONTAINER` de poort op de container. Het commando publiceert poort 3000 van de container naar `127.0.0.1:3000 `(`localhost:3000`) op de host. Zonder deze poortkoppeling zou je geen toegang hebben tot de applicatie vanaf de host.
+
+
 
 ```
 language: python
