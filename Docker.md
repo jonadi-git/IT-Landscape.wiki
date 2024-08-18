@@ -265,6 +265,8 @@ docker system prune --volumes -a
 ```
 **Functie**: Start en koppelt de services die zijn gedefinieerd in een docker-compose.yml bestand.
 
+![docker compose down/ docker system prune](https://github.com/jonadi-git/IT-Landscape/blob/main/docker%20down.png)
+
 ```
 docker-compose up -d
 
