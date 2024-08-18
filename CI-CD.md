@@ -190,6 +190,9 @@ Zorg ervoor dat je een Docker-afbeelding hebt gebouwd en dat je deze lokaal kunt
 ![generate token](https://github.com/jonadi-git/IT-Landscape/blob/main/generate%20new%20token.png)
 
 4. Geef je token een beschrijvende naam, selecteer de vereiste scopes (voor package registries is dit meestal write:packages, read:packages en delete:packages), en klik op Generate token.
+
+![Token naam](https://github.com/jonadi-git/IT-Landscape/blob/main/token%20naam.png)
+
 5. Bewaar het token veilig. Je hebt het later nodig voor authenticatie.
 
 ### Stap 3: Configureer je Docker CLI
