@@ -101,7 +101,7 @@ Ten slotte markeert de `-t` vlag je afbeelding. Dit kun je zien als een mens-lee
 
 De `.` aan het einde van het `docker build` commando geeft Docker aan dat het in de huidige directory naar de `Dockerfile` moet zoeken.
 
-### Stap 5: Image pstarten
+### Stap 5: Image opstarten
 Nu je een image hebt, kun je de applicatie in een container uitvoeren met het `docker run` commando:
 
 ```
@@ -112,6 +112,23 @@ docker run -dp 127.0.0.1:3000:3000 getting-started
 
 De `-p` flag (afkorting van `--publish`) maakt een poortkoppeling tussen de host en de container. De `-p` flag neemt een stringwaarde in het formaat `HOST:CONTAINER`, waarbij `HOST` het adres op de host is en `CONTAINER` de poort op de container. Het commando publiceert poort 3000 van de container naar `127.0.0.1:3000 `(`localhost:3000`) op de host. Zonder deze poortkoppeling zou je geen toegang hebben tot de applicatie vanaf de host.
 
+### Eindresultaat
+Open je webbrowser en ga naar [http://localhost:3000/](http://localhost:3000/).
+
+Voeg een of twee items toe en controleer of het werkt. Je kunt items markeren als voltooid en ze verwijderen.
+
+### CLI
+Voer het volgende docker ps commando uit in een terminal om je containers te bekijken.
+
+```
+docker ps
+```
+
+Een output vergelijkbaar met het volgende zou moeten verschijnen.
+
+
+### Samenvatting
+In deze sectie heb je de basisprincipes geleerd over het maken van een Dockerfile om een afbeelding te bouwen. Nadat je een afbeelding had gebouwd, startte je een container en zag je de draaiende applicatie.
 
 
 ```
