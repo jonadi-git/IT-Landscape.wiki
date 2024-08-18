@@ -254,6 +254,18 @@ docker-compose up
 **Functie**: Start en koppelt de services die zijn gedefinieerd in een docker-compose.yml bestand.
 
 ```
+docker-compose down
+
+```
+**Functie**: Start en koppelt de services die zijn gedefinieerd in een docker-compose.yml bestand.
+
+```
+docker system prune --volumes -a
+
+```
+**Functie**: Start en koppelt de services die zijn gedefinieerd in een docker-compose.yml bestand.
+
+```
 docker-compose up -d
 
 ```
