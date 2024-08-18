@@ -169,34 +169,12 @@ In deze handleiding wordt uitgelegd hoe je een Docker-afbeelding automatisch kun
 
 ### Vereisten
 
-* Een GitHub-account
-* Een repository op GitHub
-* Docker geïnstalleerd en draaiend op je machine
+* GitHub-account: Voor toegang tot GitHub en je repositories.
+* GitHub Repository: Waar je Dockerfile en projectbestanden worden opgeslagen.
+* Docker: Voor het bouwen van Docker-afbeeldingen.
+* GitHub Packages: Voor het hosten van je Docker-Image.
+* VSCode of andere IDE: Voor het maken en bewerken van workflow-bestanden.
 
-### Stap 1: Voorbereidingen
-Zorg ervoor dat je een Docker-afbeelding hebt gebouwd en dat je deze lokaal kunt uitvoeren. Je kunt dit controleren door de afbeelding te bouwen en een container te starten zoals beschreven in de basisdocumentatie.
-
-### Stap 2: Maak een GitHub Package Registry Token aan
-1. Ga naar je GitHub-account en navigeer naar `Settings`.
-
-![github account](https://github.com/jonadi-git/IT-Landscape/blob/main/github%20accoutn.png)
-
-2. In het linkerzijmenu scroll tot beneden en klik op `Developer settings`.
-
-![developer settings](https://github.com/jonadi-git/IT-Landscape/blob/main/developer%20settings.png)
-
-3. Klik op `Personal access tokens` vervolgens op `Fine-grained tokens` en daarna op `Generate token`.
-
-![generate token](https://github.com/jonadi-git/IT-Landscape/blob/main/generate%20new%20token.png)
-
-4. Geef je token een beschrijvende naam, selecteer de vereiste scopes (voor package registries is dit meestal write:packages, read:packages en delete:packages), en klik op Generate token.
-
-![Token naam](https://github.com/jonadi-git/IT-Landscape/blob/main/token%20naam.png)
-
-5. Bewaar het token veilig. Je hebt het later nodig voor authenticatie.
-
-### Stap 3: Configureer je Docker CLI
-Voordat je je afbeelding naar de GitHub Package Registry kunt pushen, moet je je Docker CLI configureren om je te authenticeren bij GitHub.
 
 ### Stap 1: Open VSCode
 
@@ -223,10 +201,11 @@ Open het `publish-image.yaml` bestand en voeg de volgende YAML-configuratie toe.
 
 ![voorbeeld yaml config](https://github.com/jonadi-git/IT-Landscape/blob/main/publish%20yml%20config.png)
 
-Je eigen YAML-configuratie kan je vinden in Github Actions daarna op `Configure` en vervolgens kopier je de code.
+Je eigen YAML-configuratie code kan je vinden in Github `Actions` daarna klik je op `Configure` en vervolgens kopieer je de code.
 ![publish yml config](https://github.com/jonadi-git/IT-Landscape/blob/main/actions.png)
 
 **Voorbeeld hoe je `Configure `code eruit moet zien**
+
 ```
 #
 name: Create and publish a Docker image
@@ -299,6 +278,13 @@ jobs:
 2. Je zou de nieuwe .github/workflows en publish-image.yml bestanden moeten zien als ongecommit.
 3. Voer een commit uit met een bericht zoals “Add automated Docker image build and push workflow”
 4. Klik op de knop om je wijzigingen naar GitHub te pushen.
+
+### Stap 7: Test de Workflow
+Maak de commit en push deze naar de release branch van je repository.
+Controleer de Actions tab in je GitHub-repository om te zien of de workflow is uitgevoerd en of de Docker-image is gepusht naar GitHub Packages.
+
+![test workflow](https://github.com/jonadi-git/IT-Landscape/blob/main/eindresultaat%20git%20commit.png)
+
 
 ***
 
