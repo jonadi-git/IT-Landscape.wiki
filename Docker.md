@@ -267,13 +267,13 @@ docker-compose up
 docker-compose down
 
 ```
-**Functie**: Start en koppelt de services die zijn gedefinieerd in een docker-compose.yml bestand.
+**Functie**: Stopt en verwijdert containers en netwerken..
 
 ```
 docker system prune --volumes -a
 
 ```
-**Functie**: Start en koppelt de services die zijn gedefinieerd in een docker-compose.yml bestand.
+**Functie**: Deze commando wordt gebruikt om schijfruimte vrij te maken door ongebruikte Docker-resources te verwijderen..
 
 ![docker compose down/ docker system prune](https://github.com/jonadi-git/IT-Landscape/blob/main/docker%20down.png)
 
