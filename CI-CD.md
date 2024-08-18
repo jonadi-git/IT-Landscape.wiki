@@ -62,10 +62,30 @@ Open een een teksteditor om bestanden te bewerken en kloon de repository getting
 git clone https://github.com/docker/getting-started-app.git
 
 ```
+![git clone](https://github.com/jonadi-git/IT-Landscape/blob/main/git-clone.png)
+
 Bekijk de inhoud van de gekloonde repository. Je zou de volgende bestanden en subdirectory's moeten zien.
 
 ### Stap 2: Dockerfile bestand aanmaken
 Om de afbeelding te bouwen, moet je een Dockerfile gebruiken. Een Dockerfile is eenvoudigweg een tekstbestand zonder extensie dat een script met instructies bevat. Docker gebruikt dit script om een containerafbeelding te bouwen. In de `getting-started-app` directory, maak je een bestand aan met de naam `Dockerfile`. Je kunt de volgende commando's gebruiken om een Dockerfile te maken, afhankelijk van je besturingssysteem.
+
+1. Navigeer naar de `getting-started-app` directory met de volgende commando:
+
+```
+cd getting-started-app
+
+```
+![cd getting started](https://github.com/jonadi-git/IT-Landscape/blob/main/cd-getting-started.png)
+
+2. Maak de `Dockerfile` bestand aan met de volgende commande:
+
+```
+touch Dockerfile
+
+```
+![touch dockerfile](https://github.com/jonadi-git/IT-Landscape/blob/main/touch-dockerfile.png)
+
+
 
 
 ### Stap 3: Inhoud Dockerfile
@@ -83,6 +103,8 @@ CMD ["node", "src/index.js"]
 EXPOSE 3000
 
 ```
+![syntax dockerfile](https://github.com/jonadi-git/IT-Landscape/blob/main/syntax-dockerfile.png)
+
 ### Stap 4: Image opbouwen 
 
 Bouw de afbeelding met de volgende commando's:
@@ -93,6 +115,9 @@ Zorg er in de terminal voor dat je je in de getting-started-app directory bevind
 docker build -t getting-started .
 
 ```
+
+![docker build -t](https://github.com/jonadi-git/IT-Landscape/blob/main/docker-build-getting-started.png)
+
 **Uitleg:** Het `docker build` commando gebruikt de Dockerfile om een nieuwe afbeelding te bouwen. Je hebt misschien gemerkt dat Docker veel "lagen" heeft gedownload. Dit komt omdat je de builder hebt geïnstrueerd dat je wilde beginnen met de `node:18-alpine` afbeelding. Maar omdat je die afbeelding niet op je machine had, moest Docker de afbeelding downloaden.
 
 Nadat Docker de afbeelding had gedownload, hebben de instructies in de Dockerfile je applicatie gekopieerd en `yarn` gebruikt om de afhankelijkheden van je applicatie te installeren. De `CMD` directive specificeert het standaardcommando dat moet worden uitgevoerd wanneer een container wordt gestart vanuit deze afbeelding.
@@ -108,14 +133,17 @@ Nu je een image hebt, kun je de applicatie in een container uitvoeren met het `d
 docker run -dp 127.0.0.1:3000:3000 getting-started
 ```
 
+![docker run image](https://github.com/jonadi-git/IT-Landscape/blob/main/docker-run-image.png)
+
 **Uitleg:** Het `docker run` commando wordt gebruikt om een nieuwe container te starten op basis van een specifieke afbeelding. De `-d` flag (afkorting van `--detach`) voert de container op de achtergrond uit. Dit betekent dat Docker je container start en je terugbrengt naar de terminalprompt. Je kunt verifiëren dat een container draait door deze te bekijken in het Docker Dashboard onder "Containers", of door `docker ps` in de terminal uit te voeren.
 
 De `-p` flag (afkorting van `--publish`) maakt een poortkoppeling tussen de host en de container. De `-p` flag neemt een stringwaarde in het formaat `HOST:CONTAINER`, waarbij `HOST` het adres op de host is en `CONTAINER` de poort op de container. Het commando publiceert poort 3000 van de container naar `127.0.0.1:3000 `(`localhost:3000`) op de host. Zonder deze poortkoppeling zou je geen toegang hebben tot de applicatie vanaf de host.
 
 ### Eindresultaat
 Open je webbrowser en ga naar [http://localhost:3000/](http://localhost:3000/).
+![eindresultaat image](https://github.com/jonadi-git/IT-Landscape/blob/main/eindresulaat-image.png)
 
-Voeg een of twee items toe en controleer of het werkt. Je kunt items markeren als voltooid en ze verwijderen.
+Voeg een items toe en controleer of het werkt. Je kunt items markeren als voltooid en ze verwijderen.
 
 ### CLI
 Voer het volgende docker ps commando uit in een terminal om je containers te bekijken.
@@ -123,33 +151,18 @@ Voer het volgende docker ps commando uit in een terminal om je containers te bek
 ```
 docker ps
 ```
-
 Een output vergelijkbaar met het volgende zou moeten verschijnen.
+
+![docker ps image](https://github.com/jonadi-git/IT-Landscape/blob/main/docker-ps-image.png)
 
 
 ### Samenvatting
 In deze sectie heb je de basisprincipes geleerd over het maken van een Dockerfile om een afbeelding te bouwen. Nadat je een afbeelding had gebouwd, startte je een container en zag je de draaiende applicatie.
 
 
-```
-language: python
 
-python:
-  - "3.8"
 
-install:
-  - pip install -r requirements.txt
 
-script:
-  - pytest
-
-deploy:
-  provider: heroku
-  api_key: $HEROKU_API_KEY
-  app: your-heroku-app-name
-  on:
-    repo: your-github-username/your-repository
-```
 
 ***
 
