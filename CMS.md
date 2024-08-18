@@ -144,11 +144,11 @@ Volg de instructies op het scherm om WordPress te configureren.
 Volg de WordPress-installatiewizard en configureer de basisinstellingen zoals taal, basisgegevens.
 ![taal](https://github.com/jonadi-git/IT-Landscape/blob/main/foto-6.png)
 
-### Stap 8: WordPress configureren
+### Stap 8: Basisgegevens invullen
 Vul de benodigde informatie in en druk daarna op `Install WordPress`.
 ![inloggegevens](https://github.com/jonadi-git/IT-Landscape/blob/main/foto-7.png)
 
-### Stap 9: WordPress configureren
+### Stap 9: Inloggen op WordPress
 Log je nu in op WordPress met de informatie die jij hebt ingevuld in `Stap 7` .
 ![inloggegevens](https://github.com/jonadi-git/IT-Landscape/blob/main/foto-8.png)
 
