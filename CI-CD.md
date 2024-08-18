@@ -87,6 +87,7 @@ touch Dockerfile
 
 **Resultaat**
 Een andere mogelijkheid is op de `new file` icoontje(het icoon in het licht grijs vakje) te klikken en geef bestand de naam `Dockerfile`.
+
 ![resultaat dockerfile](https://github.com/jonadi-git/IT-Landscape/blob/main/resultaat%20dockerfile.png)
 
 
