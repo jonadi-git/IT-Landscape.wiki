@@ -177,9 +177,18 @@ In deze handleiding wordt uitgelegd hoe je een Docker-afbeelding automatisch kun
 Zorg ervoor dat je een Docker-afbeelding hebt gebouwd en dat je deze lokaal kunt uitvoeren. Je kunt dit controleren door de afbeelding te bouwen en een container te starten zoals beschreven in de basisdocumentatie.
 
 ### Stap 2: Maak een GitHub Package Registry Token aan
-1. Ga naar je GitHub-account en navigeer naar [Settings](https://github.com/settings/tokens).
-2. Klik op Developer settings in het linkerzijmenu.
-3. Klik op Personal access tokens en vervolgens op Generate new token.
+1. Ga naar je GitHub-account en navigeer naar `Settings`.
+
+![github account](https://github.com/jonadi-git/IT-Landscape/blob/main/github%20accoutn.png)
+
+2. In het linkerzijmenu scroll tot beneden en klik op `Developer settings`.
+
+![developer settings](https://github.com/jonadi-git/IT-Landscape/blob/main/developer%20settings.png)
+
+3. Klik op `Personal access tokens` vervolgens op `Fine-grained tokens` en daarna op `Generate token`.
+
+![generate token](https://github.com/jonadi-git/IT-Landscape/blob/main/generate%20new%20token.png)
+
 4. Geef je token een beschrijvende naam, selecteer de vereiste scopes (voor package registries is dit meestal write:packages, read:packages en delete:packages), en klik op Generate token.
 5. Bewaar het token veilig. Je hebt het later nodig voor authenticatie.
 
