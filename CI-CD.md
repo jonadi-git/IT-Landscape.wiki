@@ -148,7 +148,7 @@ Open je webbrowser en ga naar [http://localhost:3000/](http://localhost:3000/).
 Voeg een items toe en controleer of het werkt. Je kunt items markeren als voltooid en ze verwijderen.
 
 ### CLI
-Voer het volgende docker ps commando uit in een terminal om je containers te bekijken.
+Voer het volgende `docker ps` commando uit in een terminal om je containers te bekijken.
 
 ```
 docker ps
@@ -163,8 +163,28 @@ In deze sectie heb je de basisprincipes geleerd over het maken van een Dockerfil
 
 
 
+***
+## Hoe Docker Image naar GitHub Package Registry Pushen
+In deze handleiding wordt uitgelegd hoe je een Docker-afbeelding automatisch kunt pushen naar de GitHub Package Registry. Volg deze stappen om je Docker-afbeelding te configureren en te publiceren naar GitHub.
 
+### Vereisten
 
+* Een GitHub-account
+* Een repository op GitHub
+* Docker geïnstalleerd en draaiend op je machine
+
+### Stap 1: Voorbereidingen
+Zorg ervoor dat je een Docker-afbeelding hebt gebouwd en dat je deze lokaal kunt uitvoeren. Je kunt dit controleren door de afbeelding te bouwen en een container te starten zoals beschreven in de basisdocumentatie.
+
+### Stap 2: Maak een GitHub Package Registry Token aan
+1. Ga naar je GitHub-account en navigeer naar [Settings](https://github.com/settings/tokens).
+2. Klik op Developer settings in het linkerzijmenu.
+3. Klik op Personal access tokens en vervolgens op Generate new token.
+4. Geef je token een beschrijvende naam, selecteer de vereiste scopes (voor package registries is dit meestal write:packages, read:packages en delete:packages), en klik op Generate token.
+5. Bewaar het token veilig. Je hebt het later nodig voor authenticatie.
+
+### Stap 3: Configureer je Docker CLI
+Voordat je je afbeelding naar de GitHub Package Registry kunt pushen, moet je je Docker CLI configureren om je te authenticeren bij GitHub.
 
 ***
 
