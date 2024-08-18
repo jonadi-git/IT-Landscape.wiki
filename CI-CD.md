@@ -202,6 +202,7 @@ Open het `publish-image.yaml` bestand en voeg de volgende YAML-configuratie toe.
 ![voorbeeld yaml config](https://github.com/jonadi-git/IT-Landscape/blob/main/publish%20yml%20config.png)
 
 Je eigen YAML-configuratie code kan je vinden in Github `Actions` daarna klik je op `Configure` en vervolgens kopieer je de code.
+
 ![publish yml config](https://github.com/jonadi-git/IT-Landscape/blob/main/actions.png)
 
 **Voorbeeld hoe je `Configure `code eruit moet zien**
@@ -284,6 +285,10 @@ Maak de commit en push deze naar de release branch van je repository.
 Controleer de Actions tab in je GitHub-repository om te zien of de workflow is uitgevoerd en of de Docker-image is gepusht naar GitHub Packages.
 
 ![test workflow](https://github.com/jonadi-git/IT-Landscape/blob/main/eindresultaat%20git%20commit.png)
+
+### Eindresultaat: Workflow is uitgevoerd en Docker-Image is gepusht
+
+![image psuhed](https://github.com/jonadi-git/IT-Landscape/blob/main/image%20published.png)
 
 
 ***
