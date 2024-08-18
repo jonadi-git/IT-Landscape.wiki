@@ -273,7 +273,7 @@ docker-compose down
 docker system prune --volumes -a
 
 ```
-**Functie**: Deze commando wordt gebruikt om schijfruimte vrij te maken door ongebruikte Docker-resources te verwijderen..
+**Functie**: Deze commando verwijdert ongebruikte containers, netwerken, images en volumes, waardoor je Docker-omgeving wordt opgeschoond en schijfruimte vrijmaakt.
 
 ![docker compose down/ docker system prune](https://github.com/jonadi-git/IT-Landscape/blob/main/docker%20down.png)
 
