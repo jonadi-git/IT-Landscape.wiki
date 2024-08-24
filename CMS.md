@@ -149,7 +149,7 @@ Vul de benodigde informatie in en druk daarna op `Install WordPress`.
 ![inloggegevens](https://github.com/jonadi-git/IT-Landscape/blob/main/foto-7.png)
 
 ### Stap 9: Inloggen op WordPress
-Log je nu in op WordPress met de informatie die jij hebt ingevuld in `Stap 7` .
+Log je nu in op WordPress met de informatie die jij hebt ingevuld in `Stap 8` .
 ![inloggegevens](https://github.com/jonadi-git/IT-Landscape/blob/main/foto-8.png)
 
 ### Stap 10: WordPress verkennen
